@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HamLogJP 取扱説明書 - 使い方ガイド</title>
-<meta name="description" content="HamLogJP（無線交信ログ帳）の使い方ガイド。バージョン1.2.11対応。交信経路（D-STAR・DMR・特小 eQSO・Peanut などの接続先）の記録、ADX 形式の読み込み・書き出し、HAM更新サポ CSV の読み込み、D-STAR QSO Party 2026 の提出支援、QSL管理（紙QSL・eQSL・LoTW・QRZ・Club Log、QSLカードのPDF作成・写真からの受領記録）、ログ入力（プリセット・前回値の自動入力・キーボード操作）、フリラー対応、POTA/SOTA、JARL電子ログ R1.0/R2.1・Cabrillo のコンテスト提出ログ（大会ごとに自動設定）、ADIF入出力、統計、設定までを画面付きで解説します。">
+<meta name="description" content="HamLogJP（無線交信ログ帳）の使い方ガイド。バージョン1.2.12対応。交信経路（D-STAR・DMR・特小 eQSO・Peanut などの接続先）の記録、ADX 形式の読み込み・書き出し、HAM更新サポ CSV の読み込み、D-STAR QSO Party 2026 の提出支援、QSL管理（紙QSL・eQSL・LoTW・QRZ・Club Log、QSLカードのPDF作成・写真からの受領記録）、ログ入力（プリセット・前回値の自動入力・キーボード操作）、フリラー対応、POTA/SOTA、JARL電子ログ R1.0/R2.1・Cabrillo のコンテスト提出ログ（大会ごとに自動設定）、ADIF入出力、統計、設定までを画面付きで解説します。">
 <style>
   :root{
     --teal:#0E7490; --teal-d:#0a5568; --ink:#1E293B; --muted:#5B6B7B;
@@ -86,7 +86,7 @@
   <div class="wrap">
     <h1>HamLogJP 取扱説明書</h1>
     <p>アマチュア無線とフリラーの両方に対応した、日本語の交信ログアプリ「HamLogJP（無線交信ログ帳）」の使い方ガイドです。iPhone・iPad・Mac 共通の操作を、画面付きで順に説明します。</p>
-    <span class="ver">バージョン 1.2.11 対応 ・ iOS / iPadOS / macOS ・ 無料版＋プレミアム</span>
+    <span class="ver">バージョン 1.2.12 対応 ・ iOS / iPadOS / macOS ・ 無料版＋プレミアム</span>
   </div>
 </div>
 
@@ -123,6 +123,7 @@
     <li>交信ログは<strong>端末内に保存</strong>され、外部に送信されません。iCloud 同期をオンにすると、ご自身の iPhone・iPad・Mac 間でログを共有できます（Apple ID の iCloud を利用）。</li>
     <li>無料版で交信ログ 200 件まで、基本機能をお試しいただけます。ADIF 入出力や QSL 管理などはプレミアム版の機能です（第14章）。</li>
   </ul>
+  <div class="tip"><strong>1.2.12 の主な変更</strong>：国内局のコールサインから、相手局の QTH と JCC/JCG を調べて入れられるようにしました（交信の入力・編集の「コールサインからQTHを検索」。総務省の無線局等情報検索を、ボタンを押したときだけ使います。移動運用のコールサインと海外局は対象外です）。eQSL.cc で受け取った eQSL カードの画像を 1 件ずつ取得し、この端末に保存して表示できます（QSL の詳細の「eQSL カードの画像を取得」。続けて取得するときは 10 秒ほど間を空けます）。RigLink JP から取り込んだ交信に、自局の運用地として設定の常置場所が入るようになりました。これまでに取り込んだ交信で運用地が空欄のものには、設定の「RigLink JP 連携」からまとめて入れられます。アプリのアイコンを新しいデザインに変更しました。</div>
   <div class="tip"><strong>1.2.11 の主な変更</strong>：ログ一覧を日付ごとの見出しで表示し、検索で交信日（例：11/14、2026/11/14、2026/11）を指定できるようにしました。ログ入力の交信経路にアマチュア無線の VoIP（Peanut・QSO One）を追加し、チャンネル/ルーム名を記録できます。フリラーの eQSO（ルーム名・サーバー）はデジタル簡易無線・CB・LCR でも記録できます。ログ入力で運用地（マイQTH・JCC/JCG）を入力し、常置場所と移動運用の履歴から選べます。LoTW 用 ADIF は書き出す交信を選べます。フリコル（furicol.com）の交信ログ CSV を読み込めます（第8章）。WIRES-X ノード地図に一覧の日付と、更新が止まっているときの注意を表示します。統計のバンド別グラフで文字と棒が重ならないようにしました。交信経路の地図では、相手局の QTH から市区町村がわかるとき、その位置に印を置きます（市区町村名を Apple の位置検索に送ります）。Mac 用アプリ RigLink JP からの交信の取り込みで、使用リグ（MY_RIG）も受け取ります（第13章）。</div>
   <div class="tip"><strong>1.2.10 の主な変更</strong>：宇宙天気（太陽フレア・地磁気・黒点・各バンドの目安）の表示を、同じ開発者の無料アプリ「SoraGauge JP」に移しました。「宇宙天気」の画面と「HF運用」の画面から SoraGauge JP を開けます（第11章・第12章）。グレーライン世界地図と電離層 TEC マップは、これまでどおりプレミアム版の機能です。</div>
   <div class="tip"><strong>1.2.9 の主な変更</strong>：iPhone・iPad で「ADIF読み込み」「HAM更新サポ CSV読み込み」「ADX読み込み」を押してもファイルを選ぶ画面が開かない不具合を修正しました。交信の詳細に「記録情報」（交信日時・作成日時・最終更新日時・インポート日時）を追加し、最終更新日時は内容を変えて保存したときだけ変わるようにしました（第2章）。FT8・FT4 などの信号レポート（dB）・終了時刻・送信出力・自局運用者名を、ADIF・ADX・HAM更新サポ CSV から取り込んで交信の詳細で確認でき、ADIF・ADX の書き出しにも含めます。ADIF の交信開始時刻を秒まで読み込み・書き出すようにしました（第8章）。</div>
@@ -143,11 +144,11 @@
 
   <h3>Mac・iPad は3ペイン</h3>
   <p>左に機能メニュー、中央に交信ログの一覧（検索欄つき）、右に選んだ機能の画面が並びます。過去の交信を見ながら、そのまま次のログを入力できます。一覧の交信をクリックすると右側に詳細が開き、上部の「‹ 戻る」で元の画面に戻れます。</p>
-  <figure><img src="images/v120_mac_log.png" alt="Mac版の3ペイン。左メニュー、中央の交信ログ一覧、右のログ入力"><figcaption>Mac版：左メニュー／中央ログ一覧／右ログ入力の3ペイン</figcaption></figure>
-  <figure class="tablet"><img src="images/v120_ipad_log.png" alt="iPad版の3ペインのログ入力画面"><figcaption>iPad版も同じ3ペイン。Split View などで幅が狭いときは iPhone と同じ画面に自動で切り替わります</figcaption></figure>
+  <figure><img src="images/v1212_mac_log.jpg" alt="Mac版の3ペイン。左メニュー、中央の交信ログ一覧、右のログ入力"><figcaption>Mac版：左メニュー／中央ログ一覧／右ログ入力の3ペイン</figcaption></figure>
+  <figure class="tablet"><img src="images/v1212_ipad_log.jpg" alt="iPad版の3ペインのログ入力画面"><figcaption>iPad版も同じ3ペイン。Split View などで幅が狭いときは iPhone と同じ画面に自動で切り替わります</figcaption></figure>
   <h3>交信ログの一覧を種別で切り替え</h3>
   <p>交信ログの一覧（Mac・iPad は中央、iPhone は「検索・一覧」）の上にある <strong>すべて／アマチュア／フリラー</strong> で、表示する交信をワンタップで切り替えられます。検索と組み合わせて使えます（例：「アマチュア」＋「JL1」）。件数は「表示中の件数 / 全件数 QSO」で表示します。画面を開き直すと「すべて」に戻ります。表示を切り替えるだけで、交信データは変わりません。</p>
-  <figure><img src="images/v121_mac_filter.png" alt="Mac版の交信ログ一覧の上に、すべて・アマチュア・フリラーの切り替え"><figcaption>一覧の上の「すべて／アマチュア／フリラー」（Mac）</figcaption></figure>
+  <figure><img src="images/v1212_mac_filter.jpg" alt="Mac版の交信ログ一覧の上に、すべて・アマチュア・フリラーの切り替え"><figcaption>一覧の上の「すべて／アマチュア／フリラー」（Mac）</figcaption></figure>
   <div class="tip">Mac でウインドウを閉じてしまったときは、メニューの「新規ウインドウ」（<kbd>⇧</kbd><kbd>⌘</kbd><kbd>N</kbd>）で開き直せます。</div>
 
   <h3>交信の詳細（1.2.7）</h3>
@@ -161,7 +162,7 @@
     <li><strong>交信経路</strong>（1.2.8）：経路を記録した交信には「交信経路」の欄が出ます。経路が無い交信は「交信経路を追加」から入力できます（下の「交信経路」）。</li>
   </ul>
   <div class="shots">
-    <figure class="phone"><img src="images/v128_iphone_gridmap.jpg" alt="相手局への方向の地図"><figcaption>相手局への方向（4文字のグリッドの範囲を表示）</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_gridmap.jpg" alt="相手局への方向の地図"><figcaption>相手局への方向（4文字のグリッドの範囲を表示）</figcaption></figure>
   </div>
 
   <h3 id="access">交信経路（1.2.8）</h3>
@@ -176,15 +177,15 @@
   </ul>
   <div class="note">現在、交信経路は ADIF（.adi）・ADX の書き出しには含まれません（iCloud 同期とこの端末のログには保存されます）。</div>
   <div class="shots">
-    <figure class="phone"><img src="images/v128_iphone_access_card.jpg" alt="交信経路の入力欄"><figcaption>交信経路の入力（D-STAR のレピーター・eQSO の例）</figcaption></figure>
-    <figure class="phone"><img src="images/v128_iphone_access_detail.jpg" alt="交信の詳細の交信経路"><figcaption>交信の詳細の「交信経路」</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_access_card.jpg" alt="交信経路の入力欄"><figcaption>交信経路の入力（D-STAR のレピーター・eQSO の例）</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_access_detail.jpg" alt="交信の詳細の交信経路"><figcaption>交信の詳細の「交信経路」</figcaption></figure>
   </div>
 
   <h3>iPhone は片手で速記</h3>
   <p>画面下のタブで <strong>ログ入力</strong>／<strong>検索・一覧</strong>／<strong>QSL管理</strong>／<strong>メニュー</strong> を切り替えます。統計・POTA/SOTA・Es現況・データ入出力・設定などは「メニュー」から開きます。</p>
   <div class="shots">
-    <figure class="phone"><img src="images/v128_iphone_log.jpg" alt="iPhoneのログ入力画面"><figcaption>ログ入力（アマチュア無線）</figcaption></figure>
-    <figure class="phone"><img src="images/v120_iphone_qsl.png" alt="iPhoneのQSL管理画面"><figcaption>QSL管理（下のタブから）</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_log.jpg" alt="iPhoneのログ入力画面"><figcaption>ログ入力（アマチュア無線）</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_qsl.jpg" alt="iPhoneのQSL管理画面"><figcaption>QSL管理（下のタブから）</figcaption></figure>
   </div>
 </section>
 
@@ -247,7 +248,7 @@
   </table>
   <p><strong>Zello / エアインカムライト</strong>は固定チャンネルを持たないため、チャンネル欄が「チャンネル / ルーム名」の<strong>自由入力</strong>に自動で切り替わります。レポートは M5 などの形式で記録できます。</p>
   <div class="shots">
-    <figure class="phone"><img src="images/v120_iphone_free.png" alt="フリラーのログ入力。無線種別とチャンネルのチップ"><figcaption>フリラー：無線種別とチャンネルをタップで選択</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_free.jpg" alt="フリラーのログ入力。無線種別とチャンネルのチップ"><figcaption>フリラー：無線種別とチャンネルをタップで選択</figcaption></figure>
   </div>
 
   <h3 id="tokusho-map">特小レピーターMAP（1.2.6） <span class="pill free">無料</span></h3>
@@ -284,9 +285,9 @@
     <li><strong>エリア自動補完</strong>：JA1ABC/2 のようなコールから運用エリアを判定して補います。</li>
   </ul>
   <div class="shots">
-    <figure class="phone"><img src="images/v120_iphone_jcc.png" alt="QTHにコードを入れるとJCC候補が表示される"><figcaption>QTH：コードや地名の一部で JCC/JCG 候補を表示</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_jcc.jpg" alt="QTHにコードを入れるとJCC候補が表示される"><figcaption>QTH：コードや地名の一部で JCC/JCG 候補を表示</figcaption></figure>
   </div>
-  <figure><img src="images/v120_mac_jcc.png" alt="Mac版でQTH / JCC・JCGの候補を表示"><figcaption>Mac版でも同じように候補から選べます</figcaption></figure>
+  <figure><img src="images/v1212_mac_jcc.jpg" alt="Mac版でQTH / JCC・JCGの候補を表示"><figcaption>Mac版でも同じように候補から選べます</figcaption></figure>
 </section>
 
 <!-- 6 -->
@@ -307,12 +308,12 @@
     <li>スポットの「QSO入力へ」では、コールサイン・バンド・モード（スポットに書かれている場合）と、相手局の公園または山岳をログ入力に入れます。自局の山岳は変わりません。保存はログ入力画面で行います。</li>
   </ul>
   <div class="shots">
-    <figure class="phone"><img src="images/v120_iphone_pota.jpg" alt="POTAスポットの地図"><figcaption>POTA/SOTA スポット（地図）</figcaption></figure>
-    <figure class="tablet"><img src="images/v120_ipad_pota_spot.jpg" alt="スポットの詳細からハントとして保存"><figcaption>スポットの詳細から「ハント（交信）としてログに保存」</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_pota_map.jpg" alt="POTAスポットの地図"><figcaption>POTA/SOTA スポット（地図）</figcaption></figure>
+    <figure class="tablet"><img src="images/v1212_ipad_pota_spot.jpg" alt="スポットの詳細からハントとして保存"><figcaption>スポットの詳細から「ハント（交信）としてログに保存」</figcaption></figure>
   </div>
   <div class="shots">
-    <figure class="phone"><img src="images/v124_iphone_parksearch.jpg" alt="公園を検索の画面。番号と日本語の公園名、都道府県の一覧"><figcaption>公園を検索（iPhone）</figcaption></figure>
-    <figure class="phone"><img src="images/v124_iphone_pota.jpg" alt="ログ入力のPOTA/SOTA欄。相手局のPOTA公園に JP-0002 知床国立公園が選ばれ、変更・クリアのボタンがある"><figcaption>選んだ公園は「変更」「クリア」で直せます（iPhone）</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_parksearch.jpg" alt="公園を検索の画面。番号と日本語の公園名、都道府県の一覧"><figcaption>公園を検索（iPhone）</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_pota_field.jpg" alt="ログ入力のPOTA/SOTA欄。相手局のPOTA公園に JP-0002 知床国立公園が選ばれ、変更・クリアのボタンがある"><figcaption>選んだ公園は「変更」「クリア」で直せます（iPhone）</figcaption></figure>
   </div>
   <div class="tip">公園コードは、コード番号を入力するとその番号から候補を出して選べます（直接入力＋候補選択）。</div>
   <div class="tip">SOTA の山岳一覧のデータ元は SOTA（sotadata.org.uk）です。一覧に載っていることは、その山に立ち入れること・運用が許可されていること・安全であることを示すものではありません。山岳一覧の取得では、交信ログや自局のコールサインは送信しません。</div>
@@ -322,7 +323,7 @@
 <section id="contest">
   <h2><span class="n">7</span>コンテスト提出ログ</h2>
   <p>大会を選ぶと、その大会の規約に合わせて<strong>対象期間・バンド・モード・交換ナンバーの説明・重複の判定・部門・ログ形式・提出方法</strong>が自動で切り替わります。「メニュー › データ」（Mac・iPad は左メニューの「ADIF入出力・JCC/JCG更新」）→「コンテスト提出ログ書き出し」から開きます。</p>
-  <figure class="tablet"><img src="images/v122_mac_contest.png" alt="Mac版のコンテスト提出ログ画面。大会・部門の選択、規約の要点、チェック"><figcaption>コンテスト提出ログ（Mac・CQ WW RTTY を選んだところ。一部省略）</figcaption></figure>
+  <figure class="tablet"><img src="images/v1212_mac_contest.jpg" alt="Mac版のコンテスト提出ログ画面。大会・部門の選択、規約の要点、チェック"><figcaption>コンテスト提出ログ（Mac・CQ WW RTTY を選んだところ。一部省略）</figcaption></figure>
 
   <h3>対応している大会</h3>
   <table>
@@ -473,22 +474,22 @@
     <li>他のソフトがすべての項目を読み込めることは保証できません。</li>
   </ul>
   <div class="shots">
-    <figure class="phone"><img src="images/v128_iphone_hsimport.jpg" alt="HAM更新サポ CSV 読み込みの確認画面"><figcaption>HAM更新サポ CSV 読み込み（保存前の確認）</figcaption></figure>
-    <figure class="phone"><img src="images/v128_iphone_adximport.jpg" alt="ADX 読み込みの確認画面"><figcaption>ADX 読み込み（保存前の確認）</figcaption></figure>
-    <figure class="phone"><img src="images/v128_iphone_adxexport.jpg" alt="ADX 書き出し画面"><figcaption>ADX 書き出し</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_hsimport.jpg" alt="HAM更新サポ CSV 読み込みの確認画面"><figcaption>HAM更新サポ CSV 読み込み（保存前の確認）</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_adximport.jpg" alt="ADX 読み込みの確認画面"><figcaption>ADX 読み込み（保存前の確認）</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_adxexport.jpg" alt="ADX 書き出し画面"><figcaption>ADX 書き出し</figcaption></figure>
   </div>
   <div class="note">1.2.2 以前のバージョンで LoTW 用 ADIF に書き出した 12m の交信は、BAND が入っていませんでした。対象の交信を QSL 管理などで確認のうえ、必要に応じて LoTW 用 ADIF を書き出し直してください（HamLogJP が自動で再送することはありません）。</div>
   <div class="shots">
-    <figure class="phone"><img src="images/v120_iphone_data.png" alt="iPhoneのデータ画面"><figcaption>データ画面（iPhone）</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_data.jpg" alt="iPhoneのデータ画面"><figcaption>データ画面（iPhone）</figcaption></figure>
   </div>
-  <figure><img src="images/v120_mac_data.png" alt="Mac版のデータ入出力画面"><figcaption>データ入出力（Mac）</figcaption></figure>
+  <figure><img src="images/v1212_mac_data.jpg" alt="Mac版のデータ入出力画面"><figcaption>データ入出力（Mac）</figcaption></figure>
 </section>
 
 <!-- 9 -->
 <section id="qsl">
   <h2><span class="n">9</span>QSL 管理 <span class="pill">プレミアム</span></h2>
   <p>紙QSL・hQSL・eQSL・LoTW・QRZ.com・Club Log の状態を、<strong>交信ごとにまとめて管理</strong>できます。iPhone は下のタブ、Mac・iPad は左メニューの「QSL管理」から開きます。外部サービスへの送信や取得は、すべて<strong>ボタンを押したときだけ</strong>行い、自動では送りません。</p>
-  <figure><img src="images/v121_mac_qsl.png" alt="Mac版のQSL管理。上部に件数、絞り込み、一括操作のボタン、下に交信の一覧"><figcaption>QSL管理（Mac）：上から件数のまとめ／絞り込み／一括操作／交信の一覧</figcaption></figure>
+  <figure><img src="images/v1212_mac_qsl.jpg" alt="Mac版のQSL管理。上部に件数、絞り込み、一括操作のボタン、下に交信の一覧"><figcaption>QSL管理（Mac）：上から件数のまとめ／絞り込み／一括操作／交信の一覧</figcaption></figure>
 
   <h3>画面の見かた</h3>
   <ul>
@@ -498,9 +499,9 @@
     <li>一覧の各交信には、紙・LoTW・eQSL・QRZ・Club Log の状態が並びます。行を開くと詳細（下記）に進みます。</li>
   </ul>
   <div class="shots">
-    <figure class="phone"><img src="images/v121_iphone_qsl.png" alt="iPhoneのQSL管理"><figcaption>QSL管理（iPhone）</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_qsl_list.jpg" alt="iPhoneのQSL管理"><figcaption>QSL管理（iPhone）</figcaption></figure>
   </div>
-  <figure class="tablet"><img src="images/v121_ipad_qsl.jpg" alt="iPadのQSL管理"><figcaption>QSL管理（iPad）。一括操作のボタンは画面の幅に合わせて折り返します</figcaption></figure>
+  <figure class="tablet"><img src="images/v1212_ipad_qsl.jpg" alt="iPadのQSL管理"><figcaption>QSL管理（iPad）。一括操作のボタンは画面の幅に合わせて折り返します</figcaption></figure>
 
   <h3>一括操作</h3>
   <p>絞り込んだ交信に対して、まとめて操作できます（括弧内は対象の件数）。「設定 › QSL」で、一括操作の前に確認を出すかどうかを選べます。</p>
@@ -547,8 +548,8 @@
   <h2><span class="n">10</span>統計・グラフ</h2>
   <p>月別・バンド別・モード別に交信を振り返れます。年間の交信数やアクティブなバンドがひと目で分かります。</p>
   <div class="shots">
-    <figure class="phone"><img src="images/iphone_stats.png" alt="統計・グラフ（iPhone）"><figcaption>統計・グラフ（iPhone）</figcaption></figure>
-    <figure><img src="images/mac_stats.png" alt="統計・グラフ（Mac）"><figcaption>統計・グラフ（Mac）</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_stats.jpg" alt="統計・グラフ（iPhone）"><figcaption>統計・グラフ（iPhone）</figcaption></figure>
+    <figure><img src="images/v1212_mac_stats.jpg" alt="統計・グラフ（Mac）"><figcaption>統計・グラフ（Mac）</figcaption></figure>
   </div>
 </section>
 
@@ -556,7 +557,7 @@
 <section id="hf">
   <h2><span class="n">11</span>HF運用・DX Cluster</h2>
   <p>HF〜50MHz の運用に役立つ情報と、自分の運用実績を1つの画面にまとめました。iPhone は「メニュー › HF運用」、Mac・iPad は左メニューの「HF運用」から開きます。HF運用の画面・バンド実績・DXCC Matrix は無料版でも使えます。DX Cluster・グレイライン・6m Es・POTA/SOTA はプレミアム版の機能です。宇宙天気は、無料アプリ SoraGauge JP で見られます（下記）。</p>
-  <figure><img src="images/v123_mac_hf.jpg" alt="Mac版のHF運用画面。宇宙天気、DX Cluster のスポット件数、50MHz、POTA/SOTA、自分の運用実績"><figcaption>HF運用（Mac）</figcaption></figure>
+  <figure><img src="images/v1212_mac_hf.jpg" alt="Mac版のHF運用画面。宇宙天気、DX Cluster のスポット件数、50MHz、POTA/SOTA、自分の運用実績"><figcaption>HF運用（Mac）</figcaption></figure>
 
   <h3>画面の見かた</h3>
   <ul>
@@ -577,11 +578,11 @@
     <li>詳細で、スポットの内容と自分のログ上の交信状況を確かめます。</li>
     <li>交信するときは「QSO入力へ」を押すと、ログ入力の画面に切り替わります。</li>
   </ol>
-  <figure><img src="images/v123_mac_dxcluster.jpg" style="width:100%;max-width:720px;height:auto;margin:0 auto" alt="DX Cluster のスポット一覧。周波数、コールサイン、経過時間、バンド、モード、国、交信状況"><figcaption>DX Cluster のスポット一覧（Mac）</figcaption></figure>
-  <figure><img src="images/v123_mac_dxdetail.jpg" style="width:100%;max-width:720px;height:auto;margin:0 auto" alt="スポットの詳細。スポットの内容、データ元の情報、HamLogJPのログ上の交信状況"><figcaption>スポットの詳細（Mac）</figcaption></figure>
+  <figure><img src="images/v1212_mac_dxcluster.jpg" style="width:100%;max-width:720px;height:auto;margin:0 auto" alt="DX Cluster のスポット一覧。周波数、コールサイン、経過時間、バンド、モード、国、交信状況"><figcaption>DX Cluster のスポット一覧（Mac）</figcaption></figure>
+  <figure><img src="images/v1212_mac_dxdetail.jpg" style="width:100%;max-width:720px;height:auto;margin:0 auto" alt="スポットの詳細。スポットの内容、データ元の情報、HamLogJPのログ上の交信状況"><figcaption>スポットの詳細（Mac）</figcaption></figure>
   <div class="shots">
-    <figure class="phone"><img src="images/v123_iphone_dxcluster.jpg" alt="iPhoneのDX Clusterスポット一覧"><figcaption>DX Cluster（iPhone）</figcaption></figure>
-    <figure class="phone"><img src="images/v123_iphone_dxdetail.jpg" alt="iPhoneのスポット詳細と「QSO入力へ」"><figcaption>スポットの詳細（iPhone）</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_dxcluster.jpg" alt="iPhoneのDX Clusterスポット一覧"><figcaption>DX Cluster（iPhone）</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_dxdetail.jpg" alt="iPhoneのスポット詳細と「QSO入力へ」"><figcaption>スポットの詳細（iPhone）</figcaption></figure>
   </div>
   <p>一覧は1スポット2行です。1行目に<strong>周波数・コールサイン・経過時間</strong>、2行目にバンド・モード・国と交信状況を表示します（Mac・iPad の広い画面ではスポットのコメントも表示）。表示中は約90秒ごとに自動で更新し、「更新」ボタンや下に引っぱる操作でも更新できます（60秒に1回まで）。画面を閉じると更新は止まります。</p>
 
@@ -594,8 +595,8 @@
     <li>NEW／WKD／CFM の表示、スポットの詳細、「QSO入力へ」は一覧と同じです。モード区分は周波数からの推定を含み、実際のモードを保証するものではありません。</li>
   </ul>
   <div class="shots">
-    <figure class="phone"><img src="images/v124_iphone_bandmap.jpg" alt="iPhoneのバンドマップ。40m を選び、7.000–7.025 MHz などの区切りごとにスポットが周波数順に並ぶ"><figcaption>バンドマップ（iPhone）</figcaption></figure>
-    <figure><img src="images/v124_mac_bandmap.jpg" style="width:100%;max-width:420px;height:auto;margin:0 auto" alt="Macのバンドマップ。近い周波数の局に左の線と「近い周波数に2局」の表示"><figcaption>バンドマップ（Mac）。近い周波数の局には左に線</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_bandmap.jpg" alt="iPhoneのバンドマップ。40m を選び、7.000–7.025 MHz などの区切りごとにスポットが周波数順に並ぶ"><figcaption>バンドマップ（iPhone）</figcaption></figure>
+    <figure><img src="images/v1212_mac_bandmap.jpg" style="width:100%;max-width:420px;height:auto;margin:0 auto" alt="Macのバンドマップ。近い周波数の局に左の線と「近い周波数に2局」の表示"><figcaption>バンドマップ（Mac）。近い周波数の局には左に線</figcaption></figure>
   </div>
 
   <h3>交信状況（NEW / WKD）と絞り込み</h3>
@@ -630,7 +631,7 @@
     <tr><td>受信範囲</td><td>「UP 5-10」のように幅で書かれている場合の範囲</td></tr>
     <tr><td>スプリット</td><td>「UP」だけなど、スプリット運用の可能性はあるが受信周波数が分からない場合</td></tr>
   </table>
-  <figure><img src="images/v124_mac_qsx.jpg" style="width:100%;max-width:560px;height:auto;margin:0 auto" alt="スポットの詳細。DX局の送信 7.005 MHz、DX局の受信(QSX) 7.0075 MHz、差 UP 2.5 kHz、根拠 コメント「QSX 7007.50」より"><figcaption>QSX の表示例（Mac・ダーク。コメント「QSX 7007.50」から読み取り）</figcaption></figure>
+  <figure><img src="images/v1212_mac_qsx.jpg" style="width:100%;max-width:560px;height:auto;margin:0 auto" alt="スポットの詳細。DX局の送信 28.315 MHz、DX局の受信(QSX) 28.325 MHz、差 UP 10 kHz、コメント「UP10」から読み取った目安"><figcaption>QSX の表示例（Mac・ダーク。コメント「QSX 7007.50」から読み取り）</figcaption></figure>
   <div class="note">QSX は第三者のコメントから読み取った<strong>参考情報</strong>です。HamLogJP は QSX をもとに送信したり、無線機の周波数を切り替えたりしません。QSX は交信ログに保存されず、「QSO入力へ」でも入力欄に入りません。送信前に、必ず DX 局自身の指示（受信周波数）を確認してください。</div>
 
   <h3>LoTW利用局と LoTW CFM の違い</h3>
@@ -639,7 +640,7 @@
 
   <h3>バンド実績</h3>
   <p>この端末の HamLogJP のログ（アマチュア無線の交信）から、<strong>バンド別・時間帯別・バンド×時間帯</strong>の交信数をグラフにします。期間（過去30日・過去90日・過去1年・全期間）と、時刻の JST／UTC を切り替えられます。通信はしません。HF運用の画面の要約は HF・50MHz（160m〜6m）だけですが、この画面では V/UHF を含むすべてのバンドを表示します。</p>
-  <figure><img src="images/v123_mac_activity.jpg" style="width:100%;max-width:720px;height:auto;margin:0 auto" alt="バンド実績。バンド別・時間帯別の交信数と、バンド×時間帯の表"><figcaption>バンド実績（Mac）</figcaption></figure>
+  <figure><img src="images/v1212_mac_activity.jpg" style="width:100%;max-width:720px;height:auto;margin:0 auto" alt="バンド実績。バンド別・時間帯別の交信数と、バンド×時間帯の表"><figcaption>バンド実績（Mac）</figcaption></figure>
   <div class="note">ご自身の過去の交信の集計で、一般的な伝搬の統計や、いまのコンディションを示すものではありません。</div>
 
   <h3>DXCC Matrix（1.2.4）</h3>
@@ -658,8 +659,8 @@
     <li>上の欄にエンティティ名やプレフィックスを入れると絞り込めます。行を選ぶとバンドごとの内訳が開きます。</li>
   </ul>
   <div class="shots">
-    <figure class="phone"><img src="images/v124_iphone_dxcc.jpg" alt="iPhoneのDXCC Matrix。交信したエンティティの数と、バンドごとの W・L・P の記号"><figcaption>DXCC Matrix（iPhone・デモ用データ）</figcaption></figure>
-    <figure><img src="images/v124_mac_dxcc.jpg" style="width:100%;max-width:560px;height:auto;margin:0 auto" alt="MacのDXCC Matrix。エンティティの行とバンドの列の表"><figcaption>DXCC Matrix（Mac・デモ用データ）</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_dxcc.jpg" alt="iPhoneのDXCC Matrix。交信したエンティティの数と、バンドごとの W・L・P の記号"><figcaption>DXCC Matrix（iPhone・デモ用データ）</figcaption></figure>
+    <figure><img src="images/v1212_mac_dxcc.jpg" style="width:100%;max-width:560px;height:auto;margin:0 auto" alt="MacのDXCC Matrix。エンティティの行とバンドの列の表"><figcaption>DXCC Matrix（Mac・デモ用データ）</figcaption></figure>
   </div>
   <div class="note">DXCC Matrix は HamLogJP のログと QSL 管理の記録を集計したものです。<strong>ARRL DXCC の正式なクレジット状況ではありません</strong>。アワードの申請状況は ARRL（LoTW）でご確認ください。</div>
 
@@ -679,8 +680,8 @@
     <li><strong>Q符号・HAM略語辞書</strong>：Q符号・HAM略語・フリラー用語を調べられます。</li>
   </ul>
   <div class="shots">
-    <figure class="phone"><img src="images/iphone_es.png" alt="6m Es現況（iPhone）"><figcaption>6m Es 現況</figcaption></figure>
-    <figure><img src="images/mac_es.png" alt="6m Es現況（Mac）"><figcaption>6m Es 現況（Mac）</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_es.jpg" alt="6m Es現況（iPhone）"><figcaption>6m Es 現況</figcaption></figure>
+    <figure><img src="images/v1212_mac_es.jpg" alt="6m Es現況（Mac）"><figcaption>6m Es 現況（Mac）</figcaption></figure>
   </div>
 
   <h3>宇宙天気は SoraGauge JP で（1.2.10）</h3>
@@ -722,9 +723,9 @@
     <li><strong>サブスクリプション管理</strong>：プレミアムの購入・復元・管理。</li>
   </ul>
   <div class="shots">
-    <figure class="phone"><img src="images/v128_iphone_gridpath.jpg" alt="距離・方位と自局のグリッドの設定"><figcaption>距離・方位の表示と「現在地から設定」</figcaption></figure>
+    <figure class="phone"><img src="images/v1212_iphone_gridpath.jpg" alt="距離・方位と自局のグリッドの設定"><figcaption>距離・方位の表示と「現在地から設定」</figcaption></figure>
   </div>
-  <figure><img src="images/paywall.png" alt="プレミアム案内" style="width:100%;max-width:520px;height:auto;margin:0 auto"><figcaption>プレミアム案内</figcaption></figure>
+  <figure><img src="images/v1212_iphone_paywall.jpg" alt="プレミアム案内" style="width:100%;max-width:520px;height:auto;margin:0 auto"><figcaption>プレミアム案内</figcaption></figure>
 </section>
 
 <!-- 14 -->
@@ -745,7 +746,7 @@
       <a href="https://jpanhamlogapp.github.io/hamlogjp-data/privacy.html">プライバシーポリシー</a>
     </div>
     <p style="margin-top:10px">© 2026 JL1LCQ. HamLogJP is an independent amateur-radio utility.</p>
-    <p class="fnote">App Store および Apple ロゴは Apple Inc. の商標です。掲載画面はバージョン 1.2.0〜1.2.4（デモ用の交信データ。DX Cluster の画面は実際のデータ）です。HF運用の画面の画像は 1.2.9 までのもので、宇宙天気の表示は 1.2.10 で SoraGauge JP への案内に変わっています。最終更新：2026年11月25日</p>
+    <p class="fnote">App Store および Apple ロゴは Apple Inc. の商標です。掲載画面はバージョン 1.2.12 のものです（Mac・iPhone・iPad。iPhone と iPad はシミュレーターで撮影）。実在の局のコールサインは、サフィックスをぼかしています。読み込みの確認画面などの一部は、架空の交信データです。最終更新：2026年11月29日</p>
   </div>
 </footer>
 
