@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HamLogJP 取扱説明書 - 使い方ガイド</title>
-<meta name="description" content="HamLogJP（無線交信ログ帳）の使い方ガイド。バージョン1.2.12対応。交信経路（D-STAR・DMR・特小 eQSO・Peanut などの接続先）の記録、ADX 形式の読み込み・書き出し、HAM更新サポ CSV の読み込み、D-STAR QSO Party 2026 の提出支援、QSL管理（紙QSL・eQSL・LoTW・QRZ・Club Log、QSLカードのPDF作成・写真からの受領記録）、ログ入力（プリセット・前回値の自動入力・キーボード操作）、フリラー対応、POTA/SOTA、JARL電子ログ R1.0/R2.1・Cabrillo のコンテスト提出ログ（大会ごとに自動設定）、ADIF入出力、統計、設定までを画面付きで解説します。">
+<meta name="description" content="HamLogJP（無線交信ログ帳）の使い方ガイド。バージョン1.2.13対応。交信経路（D-STAR・DMR・特小 eQSO・Peanut などの接続先）の記録、ADX 形式の読み込み・書き出し、HAM更新サポ CSV の読み込み、D-STAR QSO Party 2026 の提出支援、QSL管理（紙QSL・eQSL・LoTW・QRZ・Club Log、QSLカードのPDF作成・写真からの受領記録）、ログ入力（プリセット・前回値の自動入力・キーボード操作）、フリラー対応、POTA/SOTA、JARL電子ログ R1.0/R2.1・Cabrillo のコンテスト提出ログ（大会ごとに自動設定）、ADIF入出力、統計、設定までを画面付きで解説します。">
 <style>
   :root{
     --teal:#0E7490; --teal-d:#0a5568; --ink:#1E293B; --muted:#5B6B7B;
@@ -86,7 +86,7 @@
   <div class="wrap">
     <h1>HamLogJP 取扱説明書</h1>
     <p>アマチュア無線とフリラーの両方に対応した、日本語の交信ログアプリ「HamLogJP（無線交信ログ帳）」の使い方ガイドです。iPhone・iPad・Mac 共通の操作を、画面付きで順に説明します。</p>
-    <span class="ver">バージョン 1.2.12 対応 ・ iOS / iPadOS / macOS ・ 無料版＋プレミアム</span>
+    <span class="ver">バージョン 1.2.13 対応 ・ iOS / iPadOS / macOS ・ 無料版＋プレミアム</span>
   </div>
 </div>
 
@@ -123,6 +123,7 @@
     <li>交信ログは<strong>端末内に保存</strong>され、外部に送信されません。iCloud 同期をオンにすると、ご自身の iPhone・iPad・Mac 間でログを共有できます（Apple ID の iCloud を利用）。</li>
     <li>無料版で交信ログ 200 件まで、基本機能をお試しいただけます。ADIF 入出力や QSL 管理などはプレミアム版の機能です（第14章）。</li>
   </ul>
+  <div class="tip"><strong>1.2.13 の主な変更</strong>：Mac で、eQSL カードの画像を保存先のフォルダを選んで保存できるようにしました（QSL の詳細の「eQSL カードを表示」→「画像を保存…」）。iPhone・iPad の機能に変更はありません。</div>
   <div class="tip"><strong>1.2.12 の主な変更</strong>：国内局のコールサインから、相手局の QTH と JCC/JCG を調べて入れられるようにしました（交信の入力・編集の「コールサインからQTHを検索」。総務省の無線局等情報検索を、ボタンを押したときだけ使います。移動運用のコールサインと海外局は対象外です）。eQSL.cc で受け取った eQSL カードの画像を 1 件ずつ取得し、この端末に保存して表示できます（QSL の詳細の「eQSL カードの画像を取得」。続けて取得するときは 10 秒ほど間を空けます）。RigLink JP から取り込んだ交信に、自局の運用地として設定の常置場所が入るようになりました。これまでに取り込んだ交信で運用地が空欄のものには、設定の「RigLink JP 連携」からまとめて入れられます。アプリのアイコンを新しいデザインに変更しました。</div>
   <div class="tip"><strong>1.2.11 の主な変更</strong>：ログ一覧を日付ごとの見出しで表示し、検索で交信日（例：11/14、2026/11/14、2026/11）を指定できるようにしました。ログ入力の交信経路にアマチュア無線の VoIP（Peanut・QSO One）を追加し、チャンネル/ルーム名を記録できます。フリラーの eQSO（ルーム名・サーバー）はデジタル簡易無線・CB・LCR でも記録できます。ログ入力で運用地（マイQTH・JCC/JCG）を入力し、常置場所と移動運用の履歴から選べます。LoTW 用 ADIF は書き出す交信を選べます。フリコル（furicol.com）の交信ログ CSV を読み込めます（第8章）。WIRES-X ノード地図に一覧の日付と、更新が止まっているときの注意を表示します。統計のバンド別グラフで文字と棒が重ならないようにしました。交信経路の地図では、相手局の QTH から市区町村がわかるとき、その位置に印を置きます（市区町村名を Apple の位置検索に送ります）。Mac 用アプリ RigLink JP からの交信の取り込みで、使用リグ（MY_RIG）も受け取ります（第13章）。</div>
   <div class="tip"><strong>1.2.10 の主な変更</strong>：宇宙天気（太陽フレア・地磁気・黒点・各バンドの目安）の表示を、同じ開発者の無料アプリ「SoraGauge JP」に移しました。「宇宙天気」の画面と「HF運用」の画面から SoraGauge JP を開けます（第11章・第12章）。グレーライン世界地図と電離層 TEC マップは、これまでどおりプレミアム版の機能です。</div>
@@ -521,6 +522,7 @@
   <ul>
     <li>状態を変えても日付は自動では入りません。「今日の日付を記録」で入れます。</li>
     <li>変更はすべて<strong>履歴</strong>に残り、いつ・何を変えたかをあとから確認できます。</li>
+    <li><strong>eQSL カードの画像</strong>（1.2.12）：eQSL で受け取った交信では、「eQSL カードの画像を取得」でカードの画像を取得して端末に保存し、「eQSL カードを表示」で開けます。Mac では「画像を保存…」で、保存先のフォルダを選んで保存できます（1.2.13。ファイル名は「コールサイン_交信日」）。iPhone・iPad では「共有・保存」から「"ファイル"に保存」を選ぶと、保存先を選べます。</li>
   </ul>
 
   <h3>QSLカードの作成・印刷</h3>
@@ -746,7 +748,7 @@
       <a href="https://jpanhamlogapp.github.io/hamlogjp-data/privacy.html">プライバシーポリシー</a>
     </div>
     <p style="margin-top:10px">© 2026 JL1LCQ. HamLogJP is an independent amateur-radio utility.</p>
-    <p class="fnote">App Store および Apple ロゴは Apple Inc. の商標です。掲載画面はバージョン 1.2.12 のものです（Mac・iPhone・iPad。iPhone と iPad はシミュレーターで撮影）。実在の局のコールサインは、サフィックスをぼかしています。読み込みの確認画面などの一部は、架空の交信データです。最終更新：2026年11月29日</p>
+    <p class="fnote">App Store および Apple ロゴは Apple Inc. の商標です。掲載画面はバージョン 1.2.12 のものです（Mac・iPhone・iPad。iPhone と iPad はシミュレーターで撮影）。実在の局のコールサインは、サフィックスをぼかしています。読み込みの確認画面などの一部は、架空の交信データです。最終更新：2026年11月30日</p>
   </div>
 </footer>
 
