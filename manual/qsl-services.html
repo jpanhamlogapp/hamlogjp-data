@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>eQSL・LoTW・QRZ.com の登録方法 - HamLogJP 取扱説明書</title>
+<meta name="description" content="HamLogJP で使う電子QSL・オンラインログ（eQSL.cc・LoTW・QRZ.com）の登録方法と、HamLogJP からの送り方を説明します。LoTW は TQSL での署名・アップロードの手順を含みます。">
+<style>
+  :root{
+    --teal:#0E7490; --teal-d:#0a5568; --ink:#1E293B; --muted:#5B6B7B;
+    --bg:#F4F7F9; --card:#FFFFFF; --line:#E2E8ED; --accent:#0E7490;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.85;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:var(--teal);text-decoration:none;overflow-wrap:anywhere}
+  section p,section li{overflow-wrap:anywhere}
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px}
+  header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+  .navbar{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:var(--ink)}
+  .logo{width:32px;height:32px;border-radius:8px;flex:0 0 auto;display:block}
+  .navbar .home{font-size:14px}
+  .hero{padding:44px 0 20px}
+  .hero h1{font-size:30px;letter-spacing:-.01em}
+  .hero p{color:var(--muted);margin-top:12px;font-size:16px}
+  .ver{display:inline-block;margin-top:14px;background:#E6F3F6;color:var(--teal);font-weight:700;font-size:13px;padding:5px 12px;border-radius:20px}
+  .toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin:26px 0 8px}
+  .toc h2{font-size:16px;margin-bottom:12px;color:var(--ink)}
+  .toc ol{list-style:none;counter-reset:t}
+  .toc li{counter-increment:t;padding:5px 0;font-size:15px}
+  .toc li::before{content:counter(t) ". ";color:var(--teal);font-weight:700}
+  section{padding:34px 0;border-bottom:1px solid var(--line)}
+  section h2{font-size:23px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+  section h2 .n{width:34px;height:34px;flex:0 0 34px;border-radius:9px;background:#E6F3F6;color:var(--teal);display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:800}
+  section h3{font-size:17px;margin:22px 0 8px}
+  section p{color:#31404f;margin:8px 0}
+  section ul,section ol{margin:8px 0 8px 4px;padding-left:22px;color:#31404f}
+  section li{margin:5px 0}
+  strong{color:var(--ink)}
+  code{font-family:ui-monospace,Menlo,monospace;font-size:13.5px;background:#fff;border:1px solid var(--line);border-radius:5px;padding:1px 5px}
+  .tip{background:#E6F3F6;border-left:4px solid var(--teal);border-radius:8px;padding:12px 16px;margin:14px 0;font-size:15px;color:#25505e}
+  .note{background:#FFF7ED;border-left:4px solid #d98a2b;border-radius:8px;padding:12px 16px;margin:14px 0;font-size:15px;color:#7a5320}
+  .table-wrap{overflow-x:auto}
+  .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;align-items:start}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#F0F5F7;color:var(--ink);font-weight:700}
+  .menu{font-weight:700;color:var(--ink)}
+  figure{margin:18px 0}
+  figure img{border-radius:12px;box-shadow:0 10px 26px rgba(30,41,59,.12);border:1px solid var(--line);margin:0 auto}
+  figure.narrow img{max-width:min(560px,100%)}
+  figcaption{text-align:center;color:var(--muted);font-size:13px;margin-top:8px}
+  footer{padding:30px 0;text-align:center;color:var(--muted);font-size:14px}
+  footer a{margin:0 8px}
+  .fnote{font-size:12px;color:#94a3b0;margin-top:8px}
+  @media(max-width:640px){.hero h1{font-size:25px}}
+  .pdf{display:inline-block;margin-top:14px;margin-left:8px;font-size:13px;font-weight:700;padding:5px 12px;border-radius:20px;border:1px solid var(--teal)}
+  @page{size:A4;margin:12mm}
+  @media print{
+    body{background:#fff;font-size:12.5px;line-height:1.7}
+    header{position:static}
+    .navbar .home,.pdf{display:none}
+    .hero{padding:10px 0}
+    section{padding:16px 0;break-inside:auto}
+    figure,.tip,.note,table{break-inside:avoid}
+    h2,h3{break-after:avoid}
+    figure img{box-shadow:none;max-height:120mm;width:auto}
+    a{color:var(--ink)}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap navbar">
+    <div class="brand"><img class="logo" src="images/icon.png" width="32" height="32" alt=""> HamLogJP 取扱説明書</div>
+    <a class="home" href="index.html#qsl">取扱説明書に戻る</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>eQSL・LoTW・QRZ.com の登録方法</h1>
+    <p>HamLogJP の QSL 管理から使う電子QSL・オンラインログの、アカウントの作り方と、HamLogJP からログを送る手順をまとめました。各サービスは HamLogJP とは別の運営です。画面や手順は変わることがあるので、最新の情報は各サービスのサイトでご確認ください。</p>
+    <span class="ver">2026年11月時点の情報 ・ HamLogJP 1.2.13 以降 ・ QSL 管理はプレミアム版の機能</span><a class="pdf" href="qsl-services.pdf" download>PDF 版（オフライン用）</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <nav class="toc">
+    <h2>目次</h2>
+    <ol>
+      <li><a href="#overview">3 つのサービスの違い</a></li>
+      <li><a href="#eqsl">eQSL.cc の登録</a></li>
+      <li><a href="#lotw">LoTW の登録と、HamLogJP からログを送る方法</a></li>
+      <li><a href="#qrz">QRZ.com の登録</a></li>
+      <li><a href="#sources">参考にした公式の案内</a></li>
+    </ol>
+  </nav>
+</div>
+
+<div class="wrap">
+
+<section id="overview">
+  <h2><span class="n">1</span>3 つのサービスの違い</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>サービス</th><th>費用</th><th>本人確認</th><th>HamLogJP でできること</th><th>HamLogJP に登録するもの</th></tr>
+    <tr><td><strong>eQSL.cc</strong><br>電子QSLカード</td><td>基本は無料（寄付で使える機能が増えます）</td><td>無線局免許状の画像をアップロード（AG）。LoTW 登録済みならその場で確認できます</td><td>送信（「eQSLへ」）、確認（CFM）の取得、カード画像の取得</td><td>ユーザー名（コールサイン）とパスワード</td></tr>
+    <tr><td><strong>LoTW</strong><br>ARRL の交信確認</td><td>無料（アワードの申請は有料）</td><td>免許状のコピーと、氏名・住所が載った公的な書類 1 点を ARRL に提出</td><td>送る用のファイル（LoTW用ADIF）の書き出し、確認（QSL）の取得</td><td>LoTW の Web サイトのユーザー名とパスワード</td></tr>
+    <tr><td><strong>QRZ.com</strong><br>コールサインのページとログブック</td><td>アカウントは無料。ログブックへのアップロードには有料の購読（XML 以上）が必要</td><td>コールサインの登録で免許状の画像を提出</td><td>ログブックへのアップロード（「QRZへ」）</td><td>ログブックの API キー</td></tr>
+  </table>
+  </div>
+  <div class="tip">HamLogJP がこれらのサービスと通信するのは、ボタンを押したときだけです。自動では送りません。パスワードや API キーはその端末のキーチェーンにだけ保存し、iCloud には同期しません（端末ごとに登録します）。登録は「設定」の <span class="menu">QSL</span> から行います。</div>
+  <figure><img src="images/qsl_hl_settings_qsl.jpg" alt="HamLogJP の「設定」› QSL（Mac）。ここから 3 つのサービスを登録します" loading="lazy"><figcaption>HamLogJP の「設定」› QSL（Mac）。ここから 3 つのサービスを登録します</figcaption></figure>
+</section>
+
+<section id="eqsl">
+  <h2><span class="n">2</span>eQSL.cc の登録</h2>
+  <p>eQSL.cc の画面は、上部の国旗から日本語（<strong>[JP]</strong>）に切り替えられます。</p>
+
+  <h3>1) アカウントを作る</h3>
+  <ol>
+    <li>登録の画面（<a href="https://www.eqsl.cc/qslcard/Register.cfm">https://www.eqsl.cc/qslcard/Register.cfm</a>）を開きます。</li>
+    <li><strong>Callsign</strong> にコールサイン、<strong>Type</strong> は <strong>Licensed Amateur</strong>、<strong>DXCC カントリー</strong> は <strong>JAPAN</strong> を選び、次のページの項目（メールアドレスや運用地の情報など）を入力します。</li>
+    <li>数分でメールが届き、<strong>サインアップコード</strong>が書かれています。届かないときは迷惑メールのフォルダも確認してください。</li>
+    <li>登録ステップ 2 の画面（<a href="https://www.eqsl.cc/qslcard/register2.cfm">register2.cfm</a>）で、<strong>Callsign</strong>・<strong>Signup Code</strong>（メールに書かれたコード）・<strong>Make up a Password</strong>（新しく決めるパスワード。4〜14 文字）を入れ、<strong>Finish Registration</strong> を押します。</li>
+  </ol>
+  <div class="shots">
+  <figure class="narrow"><img src="images/qsl_eqsl_reg1.jpg" alt="ステップ 1：コールサイン・Licensed Amateur・JAPAN を選んで Register（入力例）" loading="lazy"><figcaption>ステップ 1：コールサイン・Licensed Amateur・JAPAN を選んで Register（入力例）</figcaption></figure>
+  <figure class="narrow"><img src="images/qsl_eqsl_reg2.jpg" alt="ステップ 2：メールのサインアップコードと、新しいパスワードを入れる" loading="lazy"><figcaption>ステップ 2：メールのサインアップコードと、新しいパスワードを入れる</figcaption></figure>
+  </div>
+  <div class="note">ここで決めたコールサインとパスワードを、あとで HamLogJP に登録します。</div>
+
+  <h3>2) 本人確認（AG: Authenticity Guaranteed）を受ける</h3>
+  <p>AG を受けると、自分の eQSL に「Authenticity Guaranteed」のロゴが入り、アワードなどに使えるようになります。ログインしてから、免許状確認のプログラムの画面（<a href="https://www.eqsl.cc/qslcard/authenticity.cfm">authenticity.cfm</a>）を開きます。日本の局は、次のどちらかの方法を使います。</p>
+  <ul>
+    <li><strong>無線局免許状の画像をアップロードする</strong>：デジタルカメラやスマートフォンで撮るか、スキャナーで読み込んだ画像をアップロードします。<strong>コールサイン・氏名・発行者の署名か捺印</strong>がはっきり読める画像にしてください。eQSL.cc のスタッフが確認し、eQSL.cc の案内では通常 2〜3 日で承認されます（総務省の無線局等情報検索に載っていない場合などは、時間がかかったり差し戻されたりします）。しばらくしてから同じ画面で状況を確かめます。</li>
+    <li><strong>LoTW で確認してもらう</strong>：すでに LoTW に登録している場合は、eQSL.cc が LoTW の登録を確かめて、すぐに承認されます。</li>
+  </ul>
+  <figure class="narrow"><img src="images/qsl_eqsl_ag_top.jpg" alt="免許状確認のプログラムの画面（日本語表示）。上に今の状況が表示されます（この例は承認済み）" loading="lazy"><figcaption>免許状確認のプログラムの画面（日本語表示）。上に今の状況が表示されます（この例は承認済み）</figcaption></figure>
+  <figure><img src="images/qsl_eqsl_ag_methods.jpg" alt="本人確認の 3 つの方法。日本の局は 2（免許状の画像をアップロード）か 3（LoTW で確認）を使います" loading="lazy"><figcaption>本人確認の 3 つの方法。日本の局は 2（免許状の画像をアップロード）か 3（LoTW で確認）を使います</figcaption></figure>
+  <div class="note">免許の住所に確認コードを郵送する方法は、アメリカとカナダの免許だけが対象です。日本の免許では使えません。</div>
+
+  <h3>3) HamLogJP に登録する</h3>
+  <ol>
+    <li>HamLogJP の「設定」› <span class="menu">QSL</span> › <span class="menu">eQSL.cc 連携</span> を開きます。</li>
+    <li><strong>ユーザー名（コールサイン）</strong> と <strong>パスワード</strong> を入れます。</li>
+    <li>QSL 管理の <span class="menu">eQSLへ</span> で送信、<span class="menu">eQSL確認を取得</span> で相手から確認された（CFM）カードを取り込めます。QSL の詳細では、受け取った eQSL カードの画像を取得して表示できます。</li>
+  </ol>
+  <figure class="narrow"><img src="images/qsl_hl_set_eqsl.jpg" alt="設定 › QSL › eQSL.cc 連携（登録済みの表示）" loading="lazy"><figcaption>設定 › QSL › eQSL.cc 連携（登録済みの表示）</figcaption></figure>
+  <div class="tip">移動運用など、eQSL.cc 側に登録していない運用地（QTH）で送るときは、先に eQSL.cc で運用地を設定してください。</div>
+</section>
+
+<section id="lotw">
+  <h2><span class="n">3</span>LoTW の登録と、HamLogJP からログを送る方法</h2>
+  <p>LoTW（Logbook of The World）は ARRL が運営する交信確認のサービスです。ログは ARRL の署名ソフト <strong>TQSL</strong> で電子署名してから送る決まりになっています。HamLogJP は送る用のファイルを作り、Mac では TQSL の起動までを手伝います。署名とアップロードは TQSL で行います。</p>
+
+  <h3>準備（初回だけ）</h3>
+  <ol>
+    <li><strong>TQSL を入れる</strong>：LoTW のサイト（<a href="https://lotw.arrl.org/">lotw.arrl.org</a>）から TQSL（無料。Mac・Windows・Linux 版）を入手してインストールします。</li>
+    <li><strong>コールサインの証明書を申し込む</strong>：TQSL のメニュー <span class="menu">Callsign Certificate</span> › <span class="menu">Request New Callsign Certificate...</span> を選び、コールサイン・氏名・住所・メールアドレスなどを入力して申し込みます。</li>
+    <li><strong>本人確認の書類を ARRL に送る</strong>：アメリカ以外の局は、<strong>免許状のコピー</strong>と、<strong>氏名と住所が載った公的な書類 1 点</strong>（運転免許証など。番号の部分は黒く塗りつぶしてかまいません）が必要です。送り方（メール・郵送など）は ARRL の案内ページ「Required Documentation」で最新の方法を確認してください。</li>
+    <li><strong>証明書を読み込む</strong>：確認が済むと、ARRL からメールで証明書のファイル（<code>.tq6</code>）と、<strong>LoTW の Web サイトのユーザー名（コールサイン）とパスワード</strong>が届きます（Web サイトのログイン画面で使います。アメリカの局にはがきで届くパスワードとは別のものです）。TQSL のメニュー <span class="menu">Callsign Certificate</span> › <span class="menu">Load Callsign Certificate from File</span>（または <span class="menu">Callsign Certificates</span> タブの <span class="menu">Load a Callsign Certificate</span>）でファイルを読み込みます。読み込むと、<span class="menu">Callsign Certificates</span> タブにコールサインが表示されます。</li>
+    <li><strong>Station Location（運用地）を作る</strong>：メニュー <span class="menu">Station Location</span> › <span class="menu">Add Station Location</span>（または <span class="menu">Station Locations</span> タブの <span class="menu">Create a new Station Location</span>）で、コールサインと運用地の情報（グリッドロケーター、CQ ゾーン、ITU ゾーンなど）を正しく入れます。本州など多くの地域は CQ 25・ITU 45 です。移動運用の場所ごとに別の Station Location を作れます。</li>
+    <li><strong>バックアップを取る</strong>：メニュー <span class="menu">File</span> › <span class="menu">Backup Station Locations, Certificates, and Preferences...</span> で、証明書と設定を 1 つのファイル（<code>.tbk</code>）に保存します。Mac の入れ替えのときは、このファイルを新しい Mac の TQSL で <span class="menu">Restore Station Locations, Certificates, and Preferences...</span> から戻します。</li>
+  </ol>
+  <div class="shots">
+  <figure><img src="images/qsl_tqsl_cert.jpg" alt="TQSL の Callsign Certificates タブ（証明書を読み込んだ状態）" loading="lazy"><figcaption>TQSL の Callsign Certificates タブ（証明書を読み込んだ状態）</figcaption></figure>
+  <figure><img src="images/qsl_tqsl_station.jpg" alt="TQSL の Station Locations タブ（運用地を作った状態）" loading="lazy"><figcaption>TQSL の Station Locations タブ（運用地を作った状態）</figcaption></figure>
+  </div>
+  <div class="note">証明書の有効期間は 3 年です。期限が近づくと TQSL が知らせるので、<span class="menu">Callsign Certificate</span> › <span class="menu">Renew Callsign Certificate</span> で更新してください。</div>
+
+  <h3>HamLogJP からログを送る（Mac）</h3>
+  <ol>
+    <li>HamLogJP の <span class="menu">QSL管理</span> で、<span class="menu">LoTW用ADIF</span>（まだ送っていないアマチュア無線の交信すべて）または <span class="menu">LoTW用ADIF（選んで）</span>（交信を選ぶ）を押し、保存先を選んでファイルを書き出します。</li>
+  </ol>
+  <figure><img src="images/qsl_hl_qsl.jpg" alt="HamLogJP の QSL 管理（Mac）。一括操作に「LoTW用ADIF」「LoTW確認を取得」があります" loading="lazy"><figcaption>HamLogJP の QSL 管理（Mac）。一括操作に「LoTW用ADIF」「LoTW確認を取得」があります</figcaption></figure>
+  <ol start="2">
+    <li>書き出し後のお知らせにある <span class="menu">TQSL を起動</span> を押します。TQSL が起動し、書き出したファイルが Finder で選択された状態で表示されます。初めてのときに TQSL が見つからない場合は、<code>tqsl.app</code> を選んでください（次回からは自動で開きます）。</li>
+    <li>TQSL の <span class="menu">Log Operations</span> タブで <strong>Sign a log and upload it automatically to LoTW</strong>（日本語表示では「ログに署名し、LoTW に自動的にアップロード」）を押すか、メニュー <span class="menu">File</span> › <span class="menu">Sign and upload ADIF or Cabrillo File...</span> を選び、書き出したファイルを選びます。</li>
+    <li>使う <strong>Station Location</strong> を選び、表示される内容（交信の期間・件数など）を確かめて、署名とアップロードを行います。</li>
+    <li>アップロードが終わったら、HamLogJP に戻ってお知らせの <span class="menu">書き出した○件を LoTW 送信済みにする</span> › <span class="menu">送信済みにする</span> を押します。TQSL の結果は HamLogJP から見えないので、アップロードが終わったときだけ押してください。</li>
+  </ol>
+  <figure class="narrow"><img src="images/qsl_tqsl_main.jpg" alt="TQSL の Log Operations タブ。いちばん上の「Sign a log and upload it automatically to LoTW」で署名・アップロードします" loading="lazy"><figcaption>TQSL の Log Operations タブ。いちばん上の「Sign a log and upload it automatically to LoTW」で署名・アップロードします</figcaption></figure>
+  <div class="tip">iPhone・iPad で書き出したファイルは、AirDrop などで TQSL の入った Mac に送り、TQSL で上の 3〜4 の操作をします。LoTW に送れるのはアマチュア無線の交信だけです（フリラーの交信は含めません）。</div>
+
+  <h3>確認（QSL）を HamLogJP に取り込む</h3>
+  <ol>
+    <li>HamLogJP の「設定」› <span class="menu">QSL</span> › <span class="menu">LoTW 確認の取得</span> に、<strong>LoTW の Web サイトのユーザー名（通常はコールサイン）とパスワード</strong>を入れます。TQSL の証明書のパスワードではありません。</li>
+    <li>QSL 管理の <span class="menu">LoTW確認を取得</span> を押すと、相手も LoTW に送って確認になった交信を取り込みます（コールサイン・バンド・時刻の前後 30 分で照合）。</li>
+  </ol>
+  <figure class="narrow"><img src="images/qsl_lotw_login.jpg" alt="LoTW の Web サイトのログイン画面（lotw.arrl.org）。HamLogJP にはこの Username と Password を登録します" loading="lazy"><figcaption>LoTW の Web サイトのログイン画面（lotw.arrl.org）。HamLogJP にはこの Username と Password を登録します</figcaption></figure>
+  <figure><img src="images/qsl_lotw_home.jpg" alt="LoTW にログインした画面。「Your QSOs」で送った交信と確認（QSL）を、「Upload File」で署名済みファイルのアップロードができます" loading="lazy"><figcaption>LoTW にログインした画面。「Your QSOs」で送った交信と確認（QSL）を、「Upload File」で署名済みファイルのアップロードができます</figcaption></figure>
+  <figure class="narrow"><img src="images/qsl_hl_set_lotw.jpg" alt="設定 › QSL › LoTW 確認の取得（Web サイトのユーザー名とパスワード）" loading="lazy"><figcaption>設定 › QSL › LoTW 確認の取得（Web サイトのユーザー名とパスワード）</figcaption></figure>
+  <div class="note">国内の交信も LoTW に送れますが、相手局も LoTW に送っていないと確認にはなりません。</div>
+</section>
+
+<section id="qrz">
+  <h2><span class="n">4</span>QRZ.com の登録</h2>
+  <p>QRZ.com は、世界中のコールサインのページ（コールブック）と、オンラインのログブックがあるサイトです。</p>
+
+  <h3>1) アカウントとコールサインのページ</h3>
+  <ol>
+    <li><a href="https://www.qrz.com/">qrz.com</a> でアカウントを作ります（無料）。QRZ のサポートの画面の <strong>Don't have a QRZ account?</strong> の <strong>Click here</strong> から始め、<strong>Your callsign</strong> にコールサインを入れて <strong>Continue</strong> を押し、続けてメールアドレスなどを入力します。アマチュア無線局は、ユーザー名をコールサインと<strong>完全に同じ</strong>にしてください（サイトの機能をすべて使うための条件です）。アカウントは 1 人 1 つだけです。</li>
+  </ol>
+  <div class="shots">
+  <figure><img src="images/qsl_qrz_support.jpg" alt="QRZ のサポートの画面。右の「Click here」から新しいアカウントを作ります" loading="lazy"><figcaption>QRZ のサポートの画面。右の「Click here」から新しいアカウントを作ります</figcaption></figure>
+  <figure><img src="images/qsl_qrz_signup.jpg" alt="Sign up for a New Account。Your callsign にコールサインを入れて Continue" loading="lazy"><figcaption>Sign up for a New Account。Your callsign にコールサインを入れて Continue</figcaption></figure>
+  </div>
+  <ol start="2">
+    <li>作ったアカウントで QRZ.com にログインします。</li>
+    <li>自分のコールサインのページがまだ無い場合は、アメリカ以外の局向けの登録画面（<a href="https://www.qrz.com/dxregister">DX Callsign Registration</a>）から申請します。国（JAPAN）、住所、ゾーンなどを入れ、<strong>License Documentation</strong> に免許状の画像を添付します。住所の番地を非公開にする選択もあります。</li>
+    <li>申請後は QRZ.com の確認待ちになり、結果はメールで届きます。確認が済むまでコールサインのページは公開されません。</li>
+  </ol>
+  <div class="note">添付する画像のファイル名は、半角英数字（例：<code>JA1ABC_license.png</code>）にしてください。日本語のファイル名では「A form validation error occurred.」と表示されて送れなかった例があります。</div>
+
+  <h3>2) ログブックの API キーを HamLogJP に登録する</h3>
+  <figure><img src="images/qsl_qrz_home.jpg" alt="QRZ.com にログインした画面。右側の「QRZ Logbook」からログブックを開きます" loading="lazy"><figcaption>QRZ.com にログインした画面。右側の「QRZ Logbook」からログブックを開きます</figcaption></figure>
+  <figure><img src="images/qsl_qrz_logbook.jpg" alt="QRZ Logbook の画面。右上の「Settings」から API キーを表示できます" loading="lazy"><figcaption>QRZ Logbook の画面。右上の「Settings」から API キーを表示できます</figcaption></figure>
+  <figure><img src="images/qsl_qrz_settings.jpg" alt="QRZ Logbook の Settings" loading="lazy"><figcaption>Settings の画面。「QRZ Logbook API」の「Show」を押すと API キーが表示されます（画像ではキーの欄を塗りつぶしています）</figcaption></figure>
+  <div class="tip">同じ画面の Start Date・End Date は、このログブックに登録できる交信の期間です。期間の外の交信はアップロードできないので、古い交信を送るときは Start Date を確かめてください。</div>
+  <ol>
+    <li>QRZ.com にログインし、右側の <strong>QRZ Logbook</strong> からログブック（<a href="https://logbook.qrz.com/">logbook.qrz.com</a>）を開いて、<strong>Settings</strong> で <strong>Show</strong> を押すと、API キーが表示されます。</li>
+    <li>HamLogJP の「設定」› <span class="menu">QSL</span> › <span class="menu">QRZ.com ログブック連携</span> に API キーを入れ、<span class="menu">接続テスト</span> で確かめます。</li>
+    <li>QSL 管理の <span class="menu">QRZへ</span>（まとめて）か、各交信の QSL の詳細からアップロードします。</li>
+  </ol>
+  <figure class="narrow"><img src="images/qsl_hl_set_qrz.jpg" alt="設定 › QSL › QRZ.com ログブック連携（API キーの登録と接続テスト）" loading="lazy"><figcaption>設定 › QSL › QRZ.com ログブック連携（API キーの登録と接続テスト）</figcaption></figure>
+  <div class="note">API を使ったログブックへの登録には、QRZ.com の <strong>XML 以上の有料購読</strong>が必要です（QRZ.com の API の案内による）。API キーを知っている人はログブックを読み書きできるので、他人に見せないでください。相手からの確認状態の取り込みには、まだ対応していません。</div>
+</section>
+
+<section id="sources">
+  <h2><span class="n">5</span>参考にした公式の案内</h2>
+  <ul>
+    <li>eQSL.cc 登録（Registration Step 1）：<a href="https://www.eqsl.cc/qslcard/Register.cfm">https://www.eqsl.cc/qslcard/Register.cfm</a></li>
+    <li>eQSL.cc 免許状確認のプログラム（ログインが必要）：<a href="https://www.eqsl.cc/qslcard/authenticity.cfm">https://www.eqsl.cc/qslcard/authenticity.cfm</a></li>
+    <li>ARRL TQSL Quick Start：<a href="https://www.arrl.org/quick-start-tqsl">https://www.arrl.org/quick-start-tqsl</a></li>
+    <li>LoTW 本人確認の書類（Required Documentation）：<a href="https://lotw.arrl.org/lotw-help/authentication/">https://lotw.arrl.org/lotw-help/authentication/</a></li>
+    <li>LoTW バックアップと復元：<a href="https://lotw.arrl.org/lotw-help/backuprestore/">https://lotw.arrl.org/lotw-help/backuprestore/</a></li>
+    <li>LoTW よくある質問：<a href="https://lotw.arrl.org/lotw-help/frequently-asked-questions/">https://lotw.arrl.org/lotw-help/frequently-asked-questions/</a></li>
+    <li>QRZ.com Logbook API：<a href="https://www.qrz.com/docs/logbook/QRZLogbookAPI.html">https://www.qrz.com/docs/logbook/QRZLogbookAPI.html</a></li>
+  </ul>
+</section>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a href="index.html">取扱説明書</a>
+      <a href="https://apps.apple.com/app/id6790925699">App Store</a>
+      <a href="https://jpanhamlogapp.github.io/hamlogjp-data/privacy.html">プライバシーポリシー</a>
+    </div>
+    <p style="margin-top:10px">© 2026 JL1LCQ. HamLogJP is an independent amateur-radio utility.</p>
+    <p class="fnote">eQSL は Air Wave Productions, LLC の登録商標です。LoTW・TQSL は ARRL（American Radio Relay League）のサービス・ソフトウェアです。QRZ.com は QRZ LLC のサービスです。HamLogJP はこれらのサービスの運営者とは関係ありません。最終更新：2026年11月30日</p>
+  </div>
+</footer>
+
+</body>
+</html>
