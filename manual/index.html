@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HamLogJP 取扱説明書 - 使い方ガイド</title>
-<meta name="description" content="HamLogJP（無線交信ログ帳）の使い方ガイド。バージョン1.2.14対応。交信経路（D-STAR・DMR・特小 eQSO・Peanut などの接続先）の記録、ADX 形式の読み込み・書き出し、HAM更新サポ CSV の読み込み、D-STAR QSO Party 2026 の提出支援、QSL管理（紙QSL・eQSL・LoTW・QRZ・Club Log、QSLカードのPDF作成・写真からの受領記録）、ログ入力（プリセット・前回値の自動入力・キーボード操作）、フリラー対応、POTA/SOTA、JARL電子ログ R1.0/R2.1・Cabrillo のコンテスト提出ログ（大会ごとに自動設定）、ADIF入出力、統計、設定までを画面付きで解説します。">
+<meta name="description" content="HamLogJP（無線交信ログ帳）の使い方ガイド。バージョン1.2.15対応。交信経路（D-STAR・DMR・特小 eQSO・Peanut などの接続先）の記録、ADX 形式の読み込み・書き出し、HAM更新サポ CSV の読み込み、D-STAR QSO Party 2026 の提出支援、QSL管理（紙QSL・eQSL・LoTW・QRZ・Club Log、QSLカードのPDF作成・写真からの受領記録）、ログ入力（プリセット・前回値の自動入力・キーボード操作）、フリラー対応、POTA/SOTA、JARL電子ログ R1.0/R2.1・Cabrillo のコンテスト提出ログ（大会ごとに自動設定）、ADIF入出力、統計、設定までを画面付きで解説します。">
 <style>
   :root{
     --teal:#0E7490; --teal-d:#0a5568; --ink:#1E293B; --muted:#5B6B7B;
@@ -57,8 +57,8 @@
   /* shots */
   figure{margin:18px 0}
   figure img{border-radius:12px;box-shadow:0 10px 26px rgba(30,41,59,.12);border:1px solid var(--line)}
-  figure.phone img{max-width:300px;margin:0 auto}
-  figure.tablet img{max-width:460px;margin:0 auto}
+  figure.phone img{max-width:min(300px,100%);margin:0 auto}
+  figure.tablet img{max-width:min(460px,100%);margin:0 auto}
   kbd{font-family:ui-monospace,Menlo,monospace;font-size:13px;background:#fff;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px}
   figcaption{text-align:center;color:var(--muted);font-size:13px;margin-top:8px}
   .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;align-items:start}
@@ -86,7 +86,7 @@
   <div class="wrap">
     <h1>HamLogJP 取扱説明書</h1>
     <p>アマチュア無線とフリラーの両方に対応した、日本語の交信ログアプリ「HamLogJP（無線交信ログ帳）」の使い方ガイドです。iPhone・iPad・Mac 共通の操作を、画面付きで順に説明します。</p>
-    <span class="ver">バージョン 1.2.14 対応 ・ iOS / iPadOS / macOS ・ 無料版＋プレミアム</span>
+    <span class="ver">バージョン 1.2.15 対応 ・ iOS / iPadOS / macOS ・ 無料版＋プレミアム</span>
   </div>
 </div>
 
@@ -103,7 +103,7 @@
       <li><a href="#contest">コンテスト提出ログ</a></li>
       <li><a href="#data">データ入出力（ADIF/CSV）</a></li>
       <li><a href="#qsl">QSL 管理</a></li>
-      <li><a href="#stats">統計・グラフ</a></li>
+      <li><a href="#stats">統計・グラフ・交信マップ</a></li>
       <li><a href="#hf">HF運用・DX Cluster</a></li>
       <li><a href="#tools">Es現況・宇宙天気の案内・WiRES-X</a></li>
       <li><a href="#settings">設定</a></li>
@@ -123,6 +123,7 @@
     <li>交信ログは<strong>端末内に保存</strong>され、外部に送信されません。iCloud 同期をオンにすると、ご自身の iPhone・iPad・Mac 間でログを共有できます（Apple ID の iCloud を利用）。</li>
     <li>無料版で交信ログ 200 件まで、基本機能をお試しいただけます。ADIF 入出力や QSL 管理などはプレミアム版の機能です（第14章）。</li>
   </ul>
+  <div class="tip"><strong>1.2.15 の主な変更</strong>：「交信マップ」を追加しました。一覧で選んだ交信を地図に表示し、自局から相手局への線を引きます。同じ日・同じ運用地の交信をまとめて表示でき、1 回の運用でどこまで交信できたかが分かります。並べ替えと、モード・日付での絞り込みにも対応しています（Mac・iPad・iPhone。無料。第10章）。</div>
   <div class="tip"><strong>1.2.14 の主な変更</strong>：交信の詳細で、入力した JCC/JCG コードの市区町村をマスタから表示し、「QTH に入れる」で相手の QTH に入れられるようにしました（Mac・iPhone・iPad）。</div>
   <div class="tip"><strong>1.2.13 の主な変更</strong>：Mac で、eQSL カードの画像を保存先のフォルダを選んで保存できるようにしました（QSL の詳細の「eQSL カードを表示」→「画像を保存…」）。iPhone・iPad の機能に変更はありません。</div>
   <div class="tip"><strong>1.2.12 の主な変更</strong>：国内局のコールサインから、相手局の QTH と JCC/JCG を調べて入れられるようにしました（交信の入力・編集の「コールサインからQTHを検索」。総務省の無線局等情報検索を、ボタンを押したときだけ使います。移動運用のコールサインと海外局は対象外です）。eQSL.cc で受け取った eQSL カードの画像を 1 件ずつ取得し、この端末に保存して表示できます（QSL の詳細の「eQSL カードの画像を取得」。続けて取得するときは 10 秒ほど間を空けます）。RigLink JP から取り込んだ交信に、自局の運用地として設定の常置場所が入るようになりました。これまでに取り込んだ交信で運用地が空欄のものには、設定の「RigLink JP 連携」からまとめて入れられます。アプリのアイコンを新しいデザインに変更しました。</div>
@@ -549,12 +550,38 @@
 
 <!-- 10 -->
 <section id="stats">
-  <h2><span class="n">10</span>統計・グラフ</h2>
+  <h2><span class="n">10</span>統計・グラフ・交信マップ</h2>
   <p>月別・バンド別・モード別に交信を振り返れます。年間の交信数やアクティブなバンドがひと目で分かります。</p>
   <div class="shots">
     <figure class="phone"><img src="images/v1212_iphone_stats.jpg" alt="統計・グラフ（iPhone）"><figcaption>統計・グラフ（iPhone）</figcaption></figure>
     <figure><img src="images/v1212_mac_stats.jpg" alt="統計・グラフ（Mac）"><figcaption>統計・グラフ（Mac）</figcaption></figure>
   </div>
+
+  <h3 id="qso-map">交信マップ（1.2.15） <span class="pill free">無料</span></h3>
+  <p>交信した相手局を地図で確かめられます。一覧で交信を選ぶと、自局から相手局への線（大圏）と印を地図に表示します。1 回の運用でどこまで交信できたかを、まとめて見ることもできます。</p>
+  <ul>
+    <li><strong>開き方</strong>：Mac・iPad は左メニューの「交信マップ」。iPhone は「メニュー」→「交信マップ」、または「検索・一覧」の日付の見出しにある地図のボタン（その日の交信をすべて選んだ状態で開きます）。</li>
+    <li><strong>選ぶ</strong>：Mac は行をクリック（<kbd>⌘</kbd> や <kbd>Shift</kbd> で複数）。iPad・iPhone は行をタップするたびに選ぶ／外すが切り替わります。Mac は地図の印をクリックしても、その交信を選べます。</li>
+    <li><strong>1 回の運用をまとめて表示</strong>：「同じ日・同じ運用地をまとめて表示」を入れると、選んだ交信と同じ日（日本時間）・同じ自局の運用地の交信を、すべて地図に表示します。</li>
+    <li><strong>並べ替え</strong>：Mac は表の見出し（日時・コールサイン・周波数・モード・QTH・距離）をクリック。iPad・iPhone は並べ替えのメニューで、項目と昇順／降順を選びます。</li>
+    <li><strong>絞り込み</strong>：「モード」で FT8・SSB などのモードを、「日付」でその日（日本時間）の交信だけを一覧に出せます。</li>
+    <li><strong>件数と最遠</strong>：地図に表示している局数、位置が分からない局数、いちばん遠い相手局と距離を表示します。距離の単位は「設定」の単位に従います。</li>
+    <li><strong>交信の詳細</strong>：Mac は行をダブルクリックするか「詳細を開く」。iPad・iPhone は行の右の ⓘ を押します。</li>
+  </ul>
+  <figure><img src="images/v1215_mac_qsomap.jpg" alt="交信マップ（Mac）。上に並べ替えできる一覧、下に地図"><figcaption>交信マップ（Mac）。日付で絞り込み、その日の交信をすべて選んだところ。上の一覧は見出しで並べ替えできます</figcaption></figure>
+  <div class="shots">
+    <figure class="phone"><img src="images/v1215_iphone_qsomap.jpg" alt="交信マップ（iPhone）。上に地図、下に一覧"><figcaption>交信マップ（iPhone）。行をタップして選びます</figcaption></figure>
+    <figure class="phone"><img src="images/v1215_iphone_loglist_map.jpg" alt="検索・一覧の日付の見出しにある地図のボタン（iPhone）"><figcaption>「検索・一覧」の日付の見出しの地図ボタンから、その日の交信を地図で開けます</figcaption></figure>
+  </div>
+  <figure class="tablet"><img src="images/v1215_ipad_qsomap.jpg" alt="交信マップ（iPad）"><figcaption>交信マップ（iPad）。左メニューから開きます</figcaption></figure>
+  <h4>相手局と自局の位置</h4>
+  <ul>
+    <li><strong>相手局</strong>：交信に入っているグリッドロケーターの位置です。4 文字のグリッドは範囲の中心に置きます（概算）。相手の QTH・JCC/JCG の市区町村がその範囲内にあれば、市区町村の位置に寄せます。</li>
+    <li><strong>グリッドの無い交信</strong>：相手の QTH（都道府県名から始まるもの）または JCC/JCG の市区町村の位置を使います。位置は Apple の地図の住所検索で求めます。<strong>送るのは市区町村名だけ</strong>で、コールサインや交信の内容は送りません。求めた位置はこの端末に保存し、同じ市区町村には保存した結果を使います。</li>
+    <li><strong>位置が分からない交信</strong>：グリッド・QTH・JCC/JCG のどれも無い交信（グリッドの無い海外局など）は地図に出ません。コールサインを地図の下に表示します。</li>
+    <li><strong>自局</strong>：「設定」の自局のグリッドロケーターの位置です。交信の「運用地」「運用地の JCC/JCG」の市区町村がそこから 30 km より離れているときは、移動運用として運用地の市区町村の位置を使います。</li>
+  </ul>
+  <div class="tip">地図の表示にはインターネット接続が必要です。住所検索は 1 回に 40 件までで、それを超えるときは「続きを調べる」で残りを調べられます。地図上の位置は目安で、実際の運用場所を示すものではありません。</div>
 </section>
 
 <!-- 11 -->
@@ -750,7 +777,7 @@
       <a href="https://jpanhamlogapp.github.io/hamlogjp-data/privacy.html">プライバシーポリシー</a>
     </div>
     <p style="margin-top:10px">© 2026 八玉子Works（JL1LCQ） · HamLogJP</p>
-    <p class="fnote">App Store および Apple ロゴは Apple Inc. の商標です。掲載画面はバージョン 1.2.12 のものです（Mac・iPhone・iPad。iPhone と iPad はシミュレーターで撮影）。実在の局のコールサインは、サフィックスをぼかしています。読み込みの確認画面などの一部は、架空の交信データです。最終更新：2026年11月30日</p>
+    <p class="fnote">App Store および Apple ロゴは Apple Inc. の商標です。掲載画面はバージョン 1.2.12 のものです（Mac・iPhone・iPad。iPhone と iPad はシミュレーターで撮影）。実在の局のコールサインは、サフィックスをぼかしています。読み込みの確認画面などの一部は、架空の交信データです。交信マップの画面はバージョン 1.2.15 のもので、相手局のコールサインのサフィックスを伏せ字（***）にしています。最終更新：2026年12月5日</p>
   </div>
 </footer>
 
