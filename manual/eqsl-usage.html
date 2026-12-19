@@ -48,6 +48,8 @@
   th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
   th{background:#F0F5F7;color:var(--ink);font-weight:700}
   .menu{font-weight:700;color:var(--ink)}
+  td ul{margin:0 0 0 2px;padding-left:18px}
+  td li{margin:3px 0}
   figure{margin:18px 0}
   figure img{border-radius:12px;box-shadow:0 10px 26px rgba(30,41,59,.12);border:1px solid var(--line);margin:0 auto}
   figure.narrow img{max-width:min(560px,100%)}
@@ -84,7 +86,7 @@
   <div class="wrap">
     <h1>eQSL.cc の使い方（無料会員と寄付会員）</h1>
     <p>eQSL.cc は無料で使い始められ、寄付をすると使える機能が増えます。無料のままでできることと、寄付会員になると増えることを分けてまとめました。eQSL.cc は HamLogJP とは別の運営です。会費や内容は変わることがあるので、最新の情報は eQSL.cc のサイトでご確認ください。</p>
-    <span class="ver">2026年12月19日に eQSL.cc の「よくある質問」で確認した内容</span>
+    <span class="ver">2026年12月19日に eQSL.cc の「よくある質問」と会員の画面で確認した内容</span>
   </div>
 </div>
 
@@ -110,12 +112,12 @@
   <p>eQSL.cc の基本のサービスは無料です。寄付の額に応じて、会員の種類が上がります。</p>
   <div class="table-wrap">
   <table>
-    <tr><th>種類</th><th>費用</th><th>有効期間</th></tr>
+    <tr><th>種類</th><th>条件（米ドル）</th><th>続け方</th></tr>
     <tr><td><strong>Regular</strong>（無料会員）</td><td>無料</td><td>—</td></tr>
-    <tr><td><strong>Bronze</strong></td><td>寄付が必要</td><td>寄付した日から 1 年</td></tr>
-    <tr><td><strong>Silver</strong></td><td>寄付が必要</td><td>寄付の額により 1 年または 2 年</td></tr>
-    <tr><td><strong>Silver Plus</strong></td><td>寄付が必要</td><td>公開されている案内には記載がありません</td></tr>
-    <tr><td>Gold・Platinum</td><td colspan="2">期限のない会員です。いまは新しく受け付けていません（以前からの会員だけが持っています）。</td></tr>
+    <tr><td><strong>Bronze</strong></td><td>直近 12 か月の寄付の合計が 12 ドル以上</td><td>月 1.5 ドルの定期払いでも Bronze になります</td></tr>
+    <tr><td><strong>Silver</strong></td><td>直近 12 か月の寄付の合計が 36 ドル以上</td><td>月 3 ドルの定期払いにすると Silver を保てます</td></tr>
+    <tr><td><strong>Silver Plus</strong>（Silver+）</td><td>月 5 ドルの定期払い（PayPal か Stripe）を続けている間</td><td>先に Silver になっておく必要はありません。定期払いが止まると、直近 12 か月の寄付の合計で決まる種類に下がります</td></tr>
+    <tr><td>Platinum</td><td colspan="2">期限のない会員です。2022 年 12 月 31 日で新しい受け付けを終えています（以前からの会員だけが持っています）。</td></tr>
   </table>
   </div>
   <div class="note">アカウントの登録と、本人確認（AG: Authenticity Guaranteed）の受け方は、<a href="qsl-services.html#eqsl">eQSL・LoTW・QRZ.com の登録方法</a>をご覧ください。AG は会員の種類とは別のもので、申請して受けます。</div>
@@ -123,7 +125,9 @@
 
 <section id="free">
   <h2><span class="n">2</span>無料会員（Regular）の使い方</h2>
-  <p>交信を送る・受け取る・確認するという基本の使い方は、無料会員のままでできます。</p>
+  <p>交信を送る・受け取る・確認するという基本の使い方は、無料会員のままでできます。ログインすると、下のメニューの画面が開きます。</p>
+  <figure class="narrow"><img src="images/qsl_eqsl_use_home.jpg" alt="ログイン後のホーム画面。InBox（届いた eQSL）、Archive、OutBox（自分が登録した交信）、Manual Log Entry（手入力）、Upload ADIF、eQSL Design などに進めます" loading="lazy"><figcaption>ログイン後のホーム画面。InBox（届いた eQSL）、Archive、OutBox（自分が登録した交信）、Manual Log Entry（手入力）、Upload ADIF、eQSL Design などに進めます</figcaption></figure>
+
 
   <h3>1) 交信を送る</h3>
   <p>eQSL.cc では、カードを相手に「送る」のではなく、自分の交信の記録を eQSL.cc に登録します。登録した記録は自分の <strong>OutBox</strong> に入り、相手の <strong>InBox</strong> に表示されます。登録の方法は 3 つあります。</p>
@@ -132,6 +136,8 @@
     <li><strong>ADIF ファイルをアップロードする</strong>：ログソフトで書き出した ADIF ファイルを「Upload an ADIF logbook file」の画面から送ります。</li>
     <li><strong>ログソフトから直接送る</strong>：eQSL.cc への送信に対応したログソフトを使います。HamLogJP（プレミアム版）では、QSL 管理の <span class="menu">eQSLへ</span> がこれにあたります。</li>
   </ul>
+  <figure><img src="images/qsl_eqsl_use_logentry.jpg" alt="Log Entry：コールサイン・日付・時刻（UTC）・バンド・モード・RST を入れて Save を押します" loading="lazy"><figcaption>Log Entry：コールサイン・日付・時刻（UTC）・バンド・モード・RST を入れて Save を押します</figcaption></figure>
+  <figure class="narrow"><img src="images/qsl_eqsl_use_upload.jpg" alt="Upload ADIF：ADIF ファイルを選んで Upload を押します" loading="lazy"><figcaption>Upload ADIF：ADIF ファイルを選んで Upload を押します</figcaption></figure>
   <div class="tip">同じ交信（コールサイン・日付・時刻・バンド・モードが同じ）をもう一度アップロードしても、重複として受け付けられません。</div>
   <div class="note">カードに載せたいひとことは、ADIF の <code>QSLMSG</code> に入れます。<code>COMMENT</code> は自分用のメモの扱いで、カードには表示されません。</div>
 
@@ -142,15 +148,21 @@
     <li>自分が登録していない交信には <strong>確認</strong> と <strong>拒否</strong> のボタンが出ます。確認は、自分のログと照らして正しいときだけ押します。拒否を押すと理由を入れられ、記録は Reject の一覧に移ります。</li>
   </ul>
 
+  <figure><img src="images/qsl_eqsl_use_inbox.jpg" alt="InBox の一覧。一番下の行は、自分の側にまだ一致する記録が無い交信で、右端に拒否（赤）と確認（緑）のボタンが出ています（相手局のコールサインとカードの画像は、ぼかしています）" loading="lazy"><figcaption>InBox の一覧。一番下の行は、自分の側にまだ一致する記録が無い交信で、右端に拒否（赤）と確認（緑）のボタンが出ています（相手局のコールサインとカードの画像は、ぼかしています）</figcaption></figure>
+  <div class="note">確認のボタンが出ている行は、相手のコールサインを自分のログで入力しまちがえている場合があります。自分のログを直して送り直すと一致し、ボタンは消えます。</div>
+  <figure class="narrow"><img src="images/qsl_eqsl_use_card.jpg" alt="届いた eQSL カードの表示。下の「Printable 4x6 (A6) format」から印刷用の画面に進めます（相手局のコールサイン・氏名・住所などは、ぼかしています）" loading="lazy"><figcaption>届いた eQSL カードの表示。下の「Printable 4x6 (A6) format」から印刷用の画面に進めます（相手局のコールサイン・氏名・住所などは、ぼかしています）</figcaption></figure>
   <h3>3) 自分のカードのデザイン</h3>
   <ul>
-    <li>カードのデザインは「My eQSL Design」の画面で決めます。カードに入る文字（コールサインや運用地など）は、プロフィールの内容から作られます。</li>
+    <li>カードのデザインは「eQSL Design」の画面で決めます。無料会員は、2 種類のスタイルのどちらかを選び、eQSL.cc が用意している画像の中から背景を選びます。カードに入る文字（コールサインや運用地など）は、プロフィールの内容から作られます。</li>
     <li>デザインはプロフィールに付くので、変えると、過去に送った分も含めてすべての eQSL が新しいデザインで表示されます。</li>
     <li>自分で用意した画像を使うことと、スタイル 4 のカードは、寄付会員（Bronze 以上）の機能です（次の章）。</li>
   </ul>
+  <figure class="narrow"><img src="images/qsl_eqsl_use_design.jpg" alt="eQSL Design の画面。いまの設定でのカードの見た目が表示されます（下半分の交信の内容は、位置を示すための見本です）" loading="lazy"><figcaption>eQSL Design の画面。いまの設定でのカードの見た目が表示されます（下半分の交信の内容は、位置を示すための見本です）</figcaption></figure>
+
 
   <h3>4) 印刷とログの取り出し</h3>
   <ul>
+    <li><strong>新着の通知</strong>：新しい eQSL が届いたことを、メールで知らせてもらえます。</li>
     <li><strong>印刷</strong>：カードを表示して「Printable 4x6 (A6) Format」を押すと、カードだけの画面になります。それをブラウザーから印刷します。</li>
     <li><strong>印刷して郵送してもらう</strong>：eQSL.cc の印刷サービスを使うと、カードを印刷して郵送してもらえます。「Postage Account」に残高が必要です（別料金）。</li>
     <li><strong>ログの取り出し</strong>：OutBox の一番下のリンクから、登録した交信を ADIF 形式でダウンロードできます。一度にダウンロードできるのは 100,000 件までです。</li>
@@ -160,13 +172,36 @@
 
 <section id="paid">
   <h2><span class="n">3</span>寄付会員（Bronze 以上）で増えること</h2>
-  <p>eQSL.cc の「よくある質問」で、Bronze 以上が条件と書かれているのは次の 3 つです。</p>
+  <p>eQSL.cc の会員の画面に書かれている、種類ごとの内容です。上の種類は、下の種類の内容をすべて含みます。</p>
   <div class="table-wrap">
   <table>
-    <tr><th>できること</th><th>条件</th><th>使い方</th></tr>
-    <tr><td><strong>自分の画像をカードに使う</strong></td><td>Bronze 以上</td><td>「My eQSL Design」の画面で画像をアップロードします。画像の形式・大きさは、スタイルを選ぶ画面に書かれているものに合わせます。</td></tr>
-    <tr><td><strong>スタイル 4 のカード</strong>（AG のロゴなど、ロゴを 3 つまで表示）</td><td>Bronze 以上。AG のロゴを出すには AG も必要</td><td>「My eQSL Design」でスタイル 4 を選びます。</td></tr>
-    <tr><td><strong>eAwards（eQSL.cc のアワード）への参加</strong></td><td>AG を受けていて、かつ Bronze 以上</td><td>「My Awards」の画面で、達成の状況を確認できます。</td></tr>
+    <tr><th>種類</th><th>増えること</th></tr>
+    <tr><td><strong>Bronze</strong></td><td>
+      <ul>
+        <li>自分の画像をカードに使えます（スタイル 3 か 4）。</li>
+        <li>カードの配置を自由に決める「eQSL Designer Tool」が使えます（スタイル 4）。AG のロゴなど、ロゴを 3 つまで入れられます。</li>
+        <li>eAwards（eQSL.cc のアワード）に参加できます（AG も必要です）。</li>
+        <li>一部の DX ペディションの eQSL を受け取れます。</li>
+        <li>公開のプロフィールが、詳しい版になります。</li>
+        <li>画面の左の列の広告の一部が出なくなります。</li>
+      </ul></td></tr>
+    <tr><td><strong>Silver</strong></td><td>
+      <ul>
+        <li>InBox と Archive の一覧に、届いたカードの小さな画像（サムネイル）が出ます。</li>
+        <li>OutBox に、一致した相手のカードのサムネイルが出ます。</li>
+        <li>自分が eQSL を送った相手の OutBox で、自分のコールサインが強調されます。</li>
+        <li>スタイル 4 のカードで、プレミアムの画像と「Silver Member」のロゴが使えます。</li>
+        <li>伝搬の予報（Propagation Forecaster）が使えます。</li>
+        <li>サポートへのメールが、Bronze や無料会員より先に対応されます。</li>
+        <li>寄付者の一覧の「Silver member」の欄に載ります。</li>
+      </ul></td></tr>
+    <tr><td><strong>Silver Plus</strong></td><td>
+      <ul>
+        <li>LoTW で確認済みの QSL を InBox に取り込み、OutBox の確認を自動で作れます。</li>
+        <li>音声付きの eQSL（AUDeQSL）を設定できます。受け取った相手が、カードと交信の内容を音声で聞けます。</li>
+        <li>プロフィールのページに、自己紹介と写真（6 枚まで）を載せられます。</li>
+        <li>eQSL.cc の今後の計画についての先行の情報（N5UP Blog）を読めます。</li>
+      </ul></td></tr>
   </table>
   </div>
   <h3>画像を使うときの注意</h3>
@@ -180,18 +215,16 @@
     <li>自分が AG を受けると、それまでに登録した交信も、さかのぼって相手のアワードに使えるようになります。</li>
     <li>たとえば eDX100（100 の国・地域と交信）は、申請も賞状のダウンロードも無料です。盾は別料金です。</li>
   </ul>
-  <div class="note">Silver と Silver Plus でさらに増える内容は、公開されている「よくある質問」には書かれていません。eQSL.cc にログインして、会員の画面（Membership）でご確認ください。</div>
 </section>
 
 <section id="dues">
   <h2><span class="n">4</span>会費と有効期間</h2>
-  <p>会費の一覧と自分のいまの会員の種類は、eQSL.cc にログインしたあとの会員の画面（<a href="https://www.eqsl.cc/QSLCard/Membership.cfm">Membership</a>）に表示されます。ログインしていないと表示されません。</p>
-  <p>公開されている「よくある質問」には、次の金額が例として書かれています（米ドル）。</p>
+  <p>会費は第 1 章の表のとおりです（米ドル）。自分のいまの会員の種類と、これまでの寄付の記録は、eQSL.cc にログインしたあとの会員の画面（<a href="https://www.eqsl.cc/QSLCard/Membership.cfm">Membership</a>）に表示されます。同じ画面から寄付ができます。</p>
   <ul>
-    <li>1 年分をまとめて払う例：Bronze は 12 ドル。あとから 24 ドルを足すと Silver になります。</li>
-    <li>毎月払う例：Bronze は月 1.5 ドル、Silver Plus は月 5 ドル。</li>
+    <li><strong>1 回で払う</strong>：Bronze は 12 ドル、Silver は 36 ドルです。払ってから 12 か月のあいだ、その種類になります。</li>
+    <li><strong>毎月払う</strong>：Bronze は月 1.5 ドル、Silver は月 3 ドル、Silver Plus は月 5 ドルの定期払いです。</li>
   </ul>
-  <div class="note">上の金額は「よくある質問」の中の例です。実際の会費は、ログイン後の会員の画面でご確認ください。</div>
+  <div class="note">会員の種類は、寄付をするとすぐに上がり、条件を満たさなくなると予告なしにすぐ下がります。</div>
   <h3>有効期間のしくみ</h3>
   <ul>
     <li>会員の種類は、<strong>直近 12 か月の寄付の合計</strong>で決まります。合計がその種類に必要な額に届かなくなると、自動で 1 つ下の種類に下がります。更新しないと、Regular（無料会員）に戻ります。</li>
@@ -200,7 +233,7 @@
   <h3>払い方の注意</h3>
   <ul>
     <li>寄付は、かならず会員の画面（Membership）から行います。eQSL.cc のメールアドレスあてに PayPal で直接送ると、どのアカウントの分か分からず、反映されません。</li>
-    <li>支払いには PayPal と Stripe が使えます。Stripe では、eQSL.cc のプロフィールと同じメールアドレスを入れます。違うアドレスだと反映されません。</li>
+    <li>支払いには PayPal と Stripe（クレジットカードなど）が使えます。小切手や現金（米ドルだけ）の郵送も受け付けています。Stripe では、eQSL.cc のプロフィールと同じメールアドレスを入れます。違うアドレスだと反映されません。</li>
     <li>PayPal の毎月の自動払いをやめるときは、PayPal の側で定期支払いを取り消します。eQSL.cc の側では止められません。</li>
     <li>コールサインを複数持っているときは、アカウントを「My Accounts」でつなぐと、寄付が合算され、すべてのアカウントが同じ会員の種類になります（つなぐのは自分のアカウントだけにします）。</li>
   </ul>
@@ -218,9 +251,11 @@
     <tr><td>自分の画像をカードに使う</td><td>できません</td><td>できます</td></tr>
     <tr><td>スタイル 4 のカード（AG のロゴなど）</td><td>できません</td><td>できます</td></tr>
     <tr><td>eAwards に参加する</td><td>できません</td><td>できます（AG も必要）</td></tr>
+    <tr><td>一覧にカードのサムネイルを出す</td><td>できません</td><td>Silver 以上でできます</td></tr>
+    <tr><td>LoTW の確認を eQSL.cc に取り込む</td><td>できません</td><td>Silver Plus でできます</td></tr>
   </table>
   </div>
-  <div class="tip">交信の確認に使うだけなら、無料会員のままで足ります。自分の写真やデザインのカードを送りたいとき、eQSL.cc のアワードに申請したいときに、寄付会員を検討してください。</div>
+  <div class="tip">交信の確認に使うだけなら、無料会員のままで足ります。自分の写真やデザインのカードを送りたいとき、eQSL.cc のアワードに申請したいときは Bronze、一覧でカードの画像を見たいときは Silver、LoTW の確認を eQSL.cc に取り込みたいときは Silver Plus が目安です。</div>
 </section>
 
 <section id="hamlogjp">
@@ -236,7 +271,7 @@
   <h2><span class="n">7</span>参考にした公式の案内</h2>
   <ul>
     <li>eQSL.cc よくある質問（Frequently Asked Questions）：<a href="https://www.eqsl.cc/QSLCard/FAQ.cfm">https://www.eqsl.cc/QSLCard/FAQ.cfm</a></li>
-    <li>eQSL.cc 会員の画面（Membership。会費の一覧はログインが必要）：<a href="https://www.eqsl.cc/QSLCard/Membership.cfm">https://www.eqsl.cc/QSLCard/Membership.cfm</a></li>
+    <li>eQSL.cc 会員の画面（Membership。種類ごとの内容と会費は、ログインすると表示されます）：<a href="https://www.eqsl.cc/QSLCard/Membership.cfm">https://www.eqsl.cc/QSLCard/Membership.cfm</a></li>
     <li>eQSL.cc eDX100 のルール：<a href="https://www.eqsl.cc/qslcard/eDX100Rules.cfm">https://www.eqsl.cc/qslcard/eDX100Rules.cfm</a></li>
   </ul>
 </section>
@@ -251,7 +286,7 @@
       <a href="https://jpanhamlogapp.github.io/hamlogjp-data/privacy.html">プライバシーポリシー</a>
     </div>
     <p style="margin-top:10px">© 2026 八玉子Works（JL1LCQ） · HamLogJP</p>
-    <p class="fnote">eQSL は Air Wave Productions, LLC の登録商標です。PayPal・Stripe は各社の商標です。HamLogJP は eQSL.cc の運営者とは関係ありません。最終更新：2026年12月19日</p>
+    <p class="fnote">eQSL は Air Wave Productions, LLC の登録商標です。PayPal・Stripe は各社の商標です。eQSL.cc の画面は 2026年12月19日のものです。HamLogJP は eQSL.cc の運営者とは関係ありません。最終更新：2026年12月19日</p>
   </div>
 </footer>
 
