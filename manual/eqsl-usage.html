@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>eQSL.cc の使い方（無料会員と寄付会員） - HamLogJP 取扱説明書</title>
+<meta name="description" content="eQSL.cc の無料会員（Regular）のままでできることと、寄付会員（Bronze 以上）になると増えること、会費と有効期間のしくみをまとめました。">
+<style>
+  :root{
+    --teal:#0E7490; --teal-d:#0a5568; --ink:#1E293B; --muted:#5B6B7B;
+    --bg:#F4F7F9; --card:#FFFFFF; --line:#E2E8ED; --accent:#0E7490;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.85;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:var(--teal);text-decoration:none;overflow-wrap:anywhere}
+  section p,section li{overflow-wrap:anywhere}
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px}
+  header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+  .navbar{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:var(--ink)}
+  .logo{width:32px;height:32px;border-radius:8px;flex:0 0 auto;display:block}
+  .navbar .home{font-size:14px}
+  .hero{padding:44px 0 20px}
+  .hero h1{font-size:30px;letter-spacing:-.01em}
+  .hero p{color:var(--muted);margin-top:12px;font-size:16px}
+  .ver{display:inline-block;margin-top:14px;background:#E6F3F6;color:var(--teal);font-weight:700;font-size:13px;padding:5px 12px;border-radius:20px}
+  .toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin:26px 0 8px}
+  .toc h2{font-size:16px;margin-bottom:12px;color:var(--ink)}
+  .toc ol{list-style:none;counter-reset:t}
+  .toc li{counter-increment:t;padding:5px 0;font-size:15px}
+  .toc li::before{content:counter(t) ". ";color:var(--teal);font-weight:700}
+  section{padding:34px 0;border-bottom:1px solid var(--line)}
+  section h2{font-size:23px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+  section h2 .n{width:34px;height:34px;flex:0 0 34px;border-radius:9px;background:#E6F3F6;color:var(--teal);display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:800}
+  section h3{font-size:17px;margin:22px 0 8px}
+  section p{color:#31404f;margin:8px 0}
+  section ul,section ol{margin:8px 0 8px 4px;padding-left:22px;color:#31404f}
+  section li{margin:5px 0}
+  strong{color:var(--ink)}
+  code{font-family:ui-monospace,Menlo,monospace;font-size:13.5px;background:#fff;border:1px solid var(--line);border-radius:5px;padding:1px 5px}
+  .tip{background:#E6F3F6;border-left:4px solid var(--teal);border-radius:8px;padding:12px 16px;margin:14px 0;font-size:15px;color:#25505e}
+  .note{background:#FFF7ED;border-left:4px solid #d98a2b;border-radius:8px;padding:12px 16px;margin:14px 0;font-size:15px;color:#7a5320}
+  .table-wrap{overflow-x:auto}
+  .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;align-items:start}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#F0F5F7;color:var(--ink);font-weight:700}
+  .menu{font-weight:700;color:var(--ink)}
+  figure{margin:18px 0}
+  figure img{border-radius:12px;box-shadow:0 10px 26px rgba(30,41,59,.12);border:1px solid var(--line);margin:0 auto}
+  figure.narrow img{max-width:min(560px,100%)}
+  figcaption{text-align:center;color:var(--muted);font-size:13px;margin-top:8px}
+  footer{padding:30px 0;text-align:center;color:var(--muted);font-size:14px}
+  footer a{margin:0 8px}
+  .fnote{font-size:12px;color:#94a3b0;margin-top:8px}
+  @media(max-width:640px){.hero h1{font-size:25px}}
+  .pdf{display:inline-block;margin-top:14px;margin-left:8px;font-size:13px;font-weight:700;padding:5px 12px;border-radius:20px;border:1px solid var(--teal)}
+  @page{size:A4;margin:12mm}
+  @media print{
+    body{background:#fff;font-size:12.5px;line-height:1.7}
+    header{position:static}
+    .navbar .home,.pdf{display:none}
+    .hero{padding:10px 0}
+    section{padding:16px 0;break-inside:auto}
+    figure,.tip,.note,table{break-inside:avoid}
+    h2,h3{break-after:avoid}
+    figure img{box-shadow:none;max-height:120mm;width:auto}
+    a{color:var(--ink)}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap navbar">
+    <div class="brand"><img class="logo" src="images/icon.png" width="32" height="32" alt=""> HamLogJP 取扱説明書</div>
+    <a class="home" href="index.html#qsl">取扱説明書に戻る</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>eQSL.cc の使い方（無料会員と寄付会員）</h1>
+    <p>eQSL.cc は無料で使い始められ、寄付をすると使える機能が増えます。無料のままでできることと、寄付会員になると増えることを分けてまとめました。eQSL.cc は HamLogJP とは別の運営です。会費や内容は変わることがあるので、最新の情報は eQSL.cc のサイトでご確認ください。</p>
+    <span class="ver">2026年12月19日に eQSL.cc の「よくある質問」で確認した内容</span>
+  </div>
+</div>
+
+<div class="wrap">
+  <nav class="toc">
+    <h2>目次</h2>
+    <ol>
+      <li><a href="#levels">会員の種類</a></li>
+      <li><a href="#free">無料会員（Regular）の使い方</a></li>
+      <li><a href="#paid">寄付会員（Bronze 以上）で増えること</a></li>
+      <li><a href="#dues">会費と有効期間</a></li>
+      <li><a href="#choose">どちらを選ぶか</a></li>
+      <li><a href="#hamlogjp">HamLogJP との関係</a></li>
+      <li><a href="#sources">参考にした公式の案内</a></li>
+    </ol>
+  </nav>
+</div>
+
+<div class="wrap">
+
+<section id="levels">
+  <h2><span class="n">1</span>会員の種類</h2>
+  <p>eQSL.cc の基本のサービスは無料です。寄付の額に応じて、会員の種類が上がります。</p>
+  <div class="table-wrap">
+  <table>
+    <tr><th>種類</th><th>費用</th><th>有効期間</th></tr>
+    <tr><td><strong>Regular</strong>（無料会員）</td><td>無料</td><td>—</td></tr>
+    <tr><td><strong>Bronze</strong></td><td>寄付が必要</td><td>寄付した日から 1 年</td></tr>
+    <tr><td><strong>Silver</strong></td><td>寄付が必要</td><td>寄付の額により 1 年または 2 年</td></tr>
+    <tr><td><strong>Silver Plus</strong></td><td>寄付が必要</td><td>公開されている案内には記載がありません</td></tr>
+    <tr><td>Gold・Platinum</td><td colspan="2">期限のない会員です。いまは新しく受け付けていません（以前からの会員だけが持っています）。</td></tr>
+  </table>
+  </div>
+  <div class="note">アカウントの登録と、本人確認（AG: Authenticity Guaranteed）の受け方は、<a href="qsl-services.html#eqsl">eQSL・LoTW・QRZ.com の登録方法</a>をご覧ください。AG は会員の種類とは別のもので、申請して受けます。</div>
+</section>
+
+<section id="free">
+  <h2><span class="n">2</span>無料会員（Regular）の使い方</h2>
+  <p>交信を送る・受け取る・確認するという基本の使い方は、無料会員のままでできます。</p>
+
+  <h3>1) 交信を送る</h3>
+  <p>eQSL.cc では、カードを相手に「送る」のではなく、自分の交信の記録を eQSL.cc に登録します。登録した記録は自分の <strong>OutBox</strong> に入り、相手の <strong>InBox</strong> に表示されます。登録の方法は 3 つあります。</p>
+  <ul>
+    <li><strong>1 件ずつ手で入力する</strong>：eQSL.cc の「Make New Log entry」の画面で入力します。</li>
+    <li><strong>ADIF ファイルをアップロードする</strong>：ログソフトで書き出した ADIF ファイルを「Upload an ADIF logbook file」の画面から送ります。</li>
+    <li><strong>ログソフトから直接送る</strong>：eQSL.cc への送信に対応したログソフトを使います。HamLogJP（プレミアム版）では、QSL 管理の <span class="menu">eQSLへ</span> がこれにあたります。</li>
+  </ul>
+  <div class="tip">同じ交信（コールサイン・日付・時刻・バンド・モードが同じ）をもう一度アップロードしても、重複として受け付けられません。</div>
+  <div class="note">カードに載せたいひとことは、ADIF の <code>QSLMSG</code> に入れます。<code>COMMENT</code> は自分用のメモの扱いで、カードには表示されません。</div>
+
+  <h3>2) 届いた eQSL を見る・確認する</h3>
+  <ul>
+    <li>届いた eQSL は <strong>InBox</strong> に並びます。カードを表示すると、その記録は <strong>Archive</strong> に移ります。Archive は「もう見たもの」を分けておく場所で、あとからも表示・印刷・確認・拒否ができます。</li>
+    <li>相手が登録した記録と、自分が登録した記録が一致すると、その交信は確認済みになります。時刻が 1 時間を超えてずれていると一致しません。</li>
+    <li>自分が登録していない交信には <strong>確認</strong> と <strong>拒否</strong> のボタンが出ます。確認は、自分のログと照らして正しいときだけ押します。拒否を押すと理由を入れられ、記録は Reject の一覧に移ります。</li>
+  </ul>
+
+  <h3>3) 自分のカードのデザイン</h3>
+  <ul>
+    <li>カードのデザインは「My eQSL Design」の画面で決めます。カードに入る文字（コールサインや運用地など）は、プロフィールの内容から作られます。</li>
+    <li>デザインはプロフィールに付くので、変えると、過去に送った分も含めてすべての eQSL が新しいデザインで表示されます。</li>
+    <li>自分で用意した画像を使うことと、スタイル 4 のカードは、寄付会員（Bronze 以上）の機能です（次の章）。</li>
+  </ul>
+
+  <h3>4) 印刷とログの取り出し</h3>
+  <ul>
+    <li><strong>印刷</strong>：カードを表示して「Printable 4x6 (A6) Format」を押すと、カードだけの画面になります。それをブラウザーから印刷します。</li>
+    <li><strong>印刷して郵送してもらう</strong>：eQSL.cc の印刷サービスを使うと、カードを印刷して郵送してもらえます。「Postage Account」に残高が必要です（別料金）。</li>
+    <li><strong>ログの取り出し</strong>：OutBox の一番下のリンクから、登録した交信を ADIF 形式でダウンロードできます。一度にダウンロードできるのは 100,000 件までです。</li>
+  </ul>
+  <div class="note">OutBox の記録は、まちがって登録したもの以外は消さないでください。消すと、相手の Archive からもその eQSL が消え、相手はその交信をアワードに使えなくなります。</div>
+</section>
+
+<section id="paid">
+  <h2><span class="n">3</span>寄付会員（Bronze 以上）で増えること</h2>
+  <p>eQSL.cc の「よくある質問」で、Bronze 以上が条件と書かれているのは次の 3 つです。</p>
+  <div class="table-wrap">
+  <table>
+    <tr><th>できること</th><th>条件</th><th>使い方</th></tr>
+    <tr><td><strong>自分の画像をカードに使う</strong></td><td>Bronze 以上</td><td>「My eQSL Design」の画面で画像をアップロードします。画像の形式・大きさは、スタイルを選ぶ画面に書かれているものに合わせます。</td></tr>
+    <tr><td><strong>スタイル 4 のカード</strong>（AG のロゴなど、ロゴを 3 つまで表示）</td><td>Bronze 以上。AG のロゴを出すには AG も必要</td><td>「My eQSL Design」でスタイル 4 を選びます。</td></tr>
+    <tr><td><strong>eAwards（eQSL.cc のアワード）への参加</strong></td><td>AG を受けていて、かつ Bronze 以上</td><td>「My Awards」の画面で、達成の状況を確認できます。</td></tr>
+  </table>
+  </div>
+  <h3>画像を使うときの注意</h3>
+  <ul>
+    <li>紙の QSL カードの画像も使えます。ただし、交信の内容を書く欄が eQSL の文字と重なるので、その欄をあらかじめ消した画像にします。</li>
+    <li>画像が大きすぎると、カードが空の枠で表示されます。スタイルを選ぶ画面に赤い注意が出たら、そこのボタンで大きさを直します。</li>
+  </ul>
+  <h3>eAwards の注意</h3>
+  <ul>
+    <li>アワードに数えられるのは、<strong>AG を受けている相手</strong>から届いた eQSL だけです。InBox と Archive の「AG」の列が「Y」の相手が対象です。</li>
+    <li>自分が AG を受けると、それまでに登録した交信も、さかのぼって相手のアワードに使えるようになります。</li>
+    <li>たとえば eDX100（100 の国・地域と交信）は、申請も賞状のダウンロードも無料です。盾は別料金です。</li>
+  </ul>
+  <div class="note">Silver と Silver Plus でさらに増える内容は、公開されている「よくある質問」には書かれていません。eQSL.cc にログインして、会員の画面（Membership）でご確認ください。</div>
+</section>
+
+<section id="dues">
+  <h2><span class="n">4</span>会費と有効期間</h2>
+  <p>会費の一覧と自分のいまの会員の種類は、eQSL.cc にログインしたあとの会員の画面（<a href="https://www.eqsl.cc/QSLCard/Membership.cfm">Membership</a>）に表示されます。ログインしていないと表示されません。</p>
+  <p>公開されている「よくある質問」には、次の金額が例として書かれています（米ドル）。</p>
+  <ul>
+    <li>1 年分をまとめて払う例：Bronze は 12 ドル。あとから 24 ドルを足すと Silver になります。</li>
+    <li>毎月払う例：Bronze は月 1.5 ドル、Silver Plus は月 5 ドル。</li>
+  </ul>
+  <div class="note">上の金額は「よくある質問」の中の例です。実際の会費は、ログイン後の会員の画面でご確認ください。</div>
+  <h3>有効期間のしくみ</h3>
+  <ul>
+    <li>会員の種類は、<strong>直近 12 か月の寄付の合計</strong>で決まります。合計がその種類に必要な額に届かなくなると、自動で 1 つ下の種類に下がります。更新しないと、Regular（無料会員）に戻ります。</li>
+    <li>年の途中で寄付を足して種類を上げた場合、上がった種類でいられるのは、最初の寄付から 12 か月までです。</li>
+  </ul>
+  <h3>払い方の注意</h3>
+  <ul>
+    <li>寄付は、かならず会員の画面（Membership）から行います。eQSL.cc のメールアドレスあてに PayPal で直接送ると、どのアカウントの分か分からず、反映されません。</li>
+    <li>支払いには PayPal と Stripe が使えます。Stripe では、eQSL.cc のプロフィールと同じメールアドレスを入れます。違うアドレスだと反映されません。</li>
+    <li>PayPal の毎月の自動払いをやめるときは、PayPal の側で定期支払いを取り消します。eQSL.cc の側では止められません。</li>
+    <li>コールサインを複数持っているときは、アカウントを「My Accounts」でつなぐと、寄付が合算され、すべてのアカウントが同じ会員の種類になります（つなぐのは自分のアカウントだけにします）。</li>
+  </ul>
+</section>
+
+<section id="choose">
+  <h2><span class="n">5</span>どちらを選ぶか</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>やりたいこと</th><th>無料会員（Regular）</th><th>寄付会員（Bronze 以上）</th></tr>
+    <tr><td>交信を登録して eQSL を送る</td><td>できます</td><td>できます</td></tr>
+    <tr><td>届いた eQSL を見る・確認する・拒否する</td><td>できます</td><td>できます</td></tr>
+    <tr><td>届いたカードを自分で印刷する</td><td>できます</td><td>できます</td></tr>
+    <tr><td>登録した交信を ADIF でダウンロードする</td><td>できます</td><td>できます</td></tr>
+    <tr><td>自分の画像をカードに使う</td><td>できません</td><td>できます</td></tr>
+    <tr><td>スタイル 4 のカード（AG のロゴなど）</td><td>できません</td><td>できます</td></tr>
+    <tr><td>eAwards に参加する</td><td>できません</td><td>できます（AG も必要）</td></tr>
+  </table>
+  </div>
+  <div class="tip">交信の確認に使うだけなら、無料会員のままで足ります。自分の写真やデザインのカードを送りたいとき、eQSL.cc のアワードに申請したいときに、寄付会員を検討してください。</div>
+</section>
+
+<section id="hamlogjp">
+  <h2><span class="n">6</span>HamLogJP との関係</h2>
+  <ul>
+    <li>eQSL.cc の寄付と、HamLogJP のプレミアム版の料金は別のものです。eQSL.cc に寄付をしても HamLogJP のプレミアム版にはなりません。その逆も同じです。</li>
+    <li>HamLogJP の QSL 管理（<span class="menu">eQSLへ</span>・<span class="menu">eQSL確認を取得</span>・eQSL カードの画像の取得）は、HamLogJP のプレミアム版の機能です。使い方は<a href="index.html#qsl">取扱説明書の第9章</a>をご覧ください。</li>
+    <li>HamLogJP の無料版をお使いの場合は、eQSL.cc のサイトで交信を 1 件ずつ手で入力して送れます（上の「交信を送る」）。</li>
+  </ul>
+</section>
+
+<section id="sources">
+  <h2><span class="n">7</span>参考にした公式の案内</h2>
+  <ul>
+    <li>eQSL.cc よくある質問（Frequently Asked Questions）：<a href="https://www.eqsl.cc/QSLCard/FAQ.cfm">https://www.eqsl.cc/QSLCard/FAQ.cfm</a></li>
+    <li>eQSL.cc 会員の画面（Membership。会費の一覧はログインが必要）：<a href="https://www.eqsl.cc/QSLCard/Membership.cfm">https://www.eqsl.cc/QSLCard/Membership.cfm</a></li>
+    <li>eQSL.cc eDX100 のルール：<a href="https://www.eqsl.cc/qslcard/eDX100Rules.cfm">https://www.eqsl.cc/qslcard/eDX100Rules.cfm</a></li>
+  </ul>
+</section>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a href="index.html">取扱説明書</a>
+      <a href="https://apps.apple.com/app/id6790925699">App Store</a>
+      <a href="https://jpanhamlogapp.github.io/hamlogjp-data/privacy.html">プライバシーポリシー</a>
+    </div>
+    <p style="margin-top:10px">© 2026 八玉子Works（JL1LCQ） · HamLogJP</p>
+    <p class="fnote">eQSL は Air Wave Productions, LLC の登録商標です。PayPal・Stripe は各社の商標です。HamLogJP は eQSL.cc の運営者とは関係ありません。最終更新：2026年12月19日</p>
+  </div>
+</footer>
+
+</body>
+</html>
