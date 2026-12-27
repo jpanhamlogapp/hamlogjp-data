@@ -1,6 +1,6 @@
 {
  "dataVersion": 2,
- "updated": "2026-12-20",
+ "updated": "2026-12-27",
  "note": "POTA公式API(api.pota.app)から自動生成。日本語名(nameJa)はPOTA日本有志会(pota-jp.com)の公園リストより。未収録は英名にフォールバック。",
  "entries": [
   {
@@ -4838,7 +4838,7 @@
   },
   {
    "ref": "JP-1440",
-   "name": "Nihondaira Prefectural Nature Park",
+   "name": "Nihondaira Miho-no-matsubara Prefectural Nature Park",
    "nameJa": "日本平・三保の松原県立自然公園",
    "pref": "静岡県",
    "lat": 34.9749,
